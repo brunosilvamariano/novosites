@@ -456,7 +456,7 @@ Pre-loader Style
 
 }
 
-@media (max-width: 991.98px) {
+@media (width < 768px) {
   .background-header .main-nav .nav,
   .header-area .main-nav .nav {
     background-color: var(--rosa-surface);

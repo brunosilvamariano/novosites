@@ -1,8 +1,29 @@
+'use client'
+
+import { useLayoutEffect, useRef } from 'react'
 import { Icon } from '@/components/Icon'
+import { initializeNavigation } from '@/components/navigation'
 
 export function SiteHeader() {
+  const header = useRef<HTMLElement>(null)
+  const navigation = useRef<ReturnType<typeof initializeNavigation> | null>(null)
+
+  useLayoutEffect(() => {
+    if (!header.current) return
+    const controller = initializeNavigation(header.current)
+    navigation.current = controller
+    return () => {
+      controller.dispose()
+      navigation.current = null
+    }
+  }, [])
+
   return (
-    <header className="header-area header-sticky">
+    <header
+      ref={header}
+      className="header-area header-sticky"
+      onClick={event => navigation.current?.handleClick(event)}
+    >
       <div className="container">
           <div className="row">
               <div className="col-12">
@@ -16,6 +37,9 @@ export function SiteHeader() {
                           <Icon name="search" />
                         </form>
                       </div>
+                      <button type='button' className='menu-trigger' aria-label='Menu' aria-controls='site-navigation' aria-expanded='false'>
+                          <span aria-hidden='true'></span>
+                      </button>
                       <ul className="nav" id="site-navigation">
                         
                         <li className="scroll-to-section"><a href="#services">Serviços</a></li>
@@ -28,9 +52,6 @@ export function SiteHeader() {
                           </a>
                         </li>
                     </ul>   
-                      <button type='button' className='menu-trigger' aria-label='Menu' aria-controls='site-navigation' aria-expanded='false'>
-                          <span aria-hidden='true'></span>
-                      </button>
                       </nav>
               </div>
           </div>

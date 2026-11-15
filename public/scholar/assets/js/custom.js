@@ -2,7 +2,7 @@
 	
 	"use strict";
 
-	$(window).scroll(function() {
+	function updateHeader() {
 	  var scroll = $(window).scrollTop();
 	  var box = $('.header-text').height();
 	  var header = $('header').height();
@@ -12,7 +12,10 @@
 	  } else {
 	    $("header").removeClass("background-header");
 	  }
-	})
+	}
+
+	$(window).on('scroll pageshow', updateHeader);
+	updateHeader();
 
 	const elem = document.querySelector('.event_box');
 	const filtersElem = document.querySelector('.event_filter');

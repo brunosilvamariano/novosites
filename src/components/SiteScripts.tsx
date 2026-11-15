@@ -3,8 +3,6 @@
 import { useEffect } from 'react'
 
 const scripts = [
-  '/scholar/assets/js/navigation.js',
-  '/scholar/vendor/jquery/jquery.min.js',
   '/scholar/vendor/bootstrap/js/bootstrap.min.js',
   '/scholar/assets/js/isotope.min.js',
   '/scholar/assets/js/owl-carousel.js',

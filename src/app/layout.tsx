@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
+import Script from 'next/script'
 const title = 'Higienização de estofados, colchões e tapetes | Nítiva'
 const description = 'Higienização de sofás, poltronas, colchões e tapetes, além de impermeabilização de estofados. Peça um orçamento pelo WhatsApp.'
 
@@ -22,7 +23,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <link rel="stylesheet" href="/scholar/assets/css/owl.css" />
         <link rel="stylesheet" href="/scholar/assets/css/rosa-sul.css" />
       </head>
-      <body>{children}</body>
+      <body>
+        <Script src="/scholar/vendor/jquery/jquery.min.js" strategy="beforeInteractive" />
+        {children}
+      </body>
     </html>
   )
 }
