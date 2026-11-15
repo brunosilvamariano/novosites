@@ -4,6 +4,8 @@ import { useLayoutEffect, useRef } from 'react'
 import { Icon } from '@/components/Icon'
 import { initializeNavigation } from '@/components/navigation'
 
+import { whatsappHref } from '@/components/whatsapp'
+
 export function SiteHeader() {
   const header = useRef<HTMLElement>(null)
   const navigation = useRef<ReturnType<typeof initializeNavigation> | null>(null)
@@ -44,10 +46,10 @@ export function SiteHeader() {
                         
                         <li className="scroll-to-section"><a href="#services">Serviços</a></li>
                         <li className="scroll-to-section"><a href="#courses">Resultados</a></li>
-                        <li className="scroll-to-section"><a href="#team">Peças atendidas</a></li>
+                        <li className="scroll-to-section"><a href="#team">Quando higienizar</a></li>
                         <li className="scroll-to-section"><a href="#events">Como contratar</a></li>
                         <li className="scroll-to-section nav-quote-item">
-                          <a className="nav-quote" href="#contact">
+                          <a className="nav-quote" href={whatsappHref('Olá, equipe da Nítiva! Gostaria de saber o valor e a disponibilidade para atendimento.')} target="_blank" rel="noopener noreferrer">
                             <Icon name="whatsapp" /><span>Pedir orçamento</span>
                           </a>
                         </li>

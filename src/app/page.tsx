@@ -1,8 +1,8 @@
-import { Icon } from '@/components/Icon'
+import { FloatingContactAction } from '@/components/FloatingContactAction'
 import { SiteScripts } from '@/components/SiteScripts'
 import { Contact } from '@/sections/rosa-sul/Contact'
 import { Faq } from '@/sections/rosa-sul/Faq'
-import { GoogleReviews } from '@/sections/rosa-sul/GoogleReviews'
+import { ServicesMarquee } from '@/sections/rosa-sul/ServicesMarquee'
 import { Hero } from '@/sections/rosa-sul/Hero'
 import { HowItWorks } from '@/sections/rosa-sul/HowItWorks'
 import { Pieces } from '@/sections/rosa-sul/Pieces'
@@ -22,20 +22,14 @@ export default function HomePage() {
         <Services />
         <Faq />
         <Results />
-        <GoogleReviews />
+        <ServicesMarquee />
         <Pieces />
         <Testimonials />
         <HowItWorks />
         <Contact />
       </main>
       <SiteFooter />
-      <a
-        className="floating-quote"
-        href="#contact"
-        aria-label="Ir ao orçamento demonstrativo"
-      >
-        <Icon name="whatsapp" />
-      </a>
+      <FloatingContactAction />
       <SiteScripts />
     </>
   )

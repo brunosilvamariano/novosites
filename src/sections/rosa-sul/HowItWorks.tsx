@@ -1,5 +1,7 @@
 import { Icon } from '@/components/Icon'
 
+import { whatsappHref } from '@/components/whatsapp'
+
 export function HowItWorks() {
   return (
     <section aria-labelledby="events-title" className="section events" id="events">
@@ -28,7 +30,7 @@ export function HowItWorks() {
                     </li>
                     <li><span>Enquadramento</span><h6>Peça inteira</h6></li><li><span>Detalhe:</span><h6>Medidas</h6></li><li><span>Retorno:</span><h6>WhatsApp</h6></li>
                   </ul>
-                  <a href="#contact" className="step-whatsapp" aria-label="Conversar no WhatsApp (nova aba)"><Icon name="whatsapp" /></a>
+                  <a href={whatsappHref('Olá, equipe da Nítiva! Quero enviar uma foto da peça para avaliação.')} target="_blank" rel="noopener noreferrer" className="step-whatsapp" aria-label="Conversar no WhatsApp (nova aba)"><Icon name="whatsapp" /></a>
                 </div>
               </div>
             </div>
@@ -49,7 +51,7 @@ export function HowItWorks() {
                     </li>
                     <li><span>Material</span><h6>Tipo de tecido</h6></li><li><span>Detalhe:</span><h6>Estado da peça</h6></li><li><span>Proposta</span><h6>Valor do serviço</h6></li>
                   </ul>
-                  <a href="#contact" className="step-whatsapp" aria-label="Conversar no WhatsApp (nova aba)"><Icon name="whatsapp" /></a>
+                  <a href={whatsappHref('Olá, equipe da Nítiva! Quero saber quais informações vocês precisam para calcular o orçamento.')} target="_blank" rel="noopener noreferrer" className="step-whatsapp" aria-label="Conversar no WhatsApp (nova aba)"><Icon name="whatsapp" /></a>
                 </div>
               </div>
             </div>
@@ -70,7 +72,7 @@ export function HowItWorks() {
                     </li>
                     <li><span>Dia</span><h6>Data combinada</h6></li><li><span>Detalhe:</span><h6>Horário</h6></li><li><span>Retorno:</span><h6>Confirmação</h6></li>
                   </ul>
-                  <a href="#contact" className="step-whatsapp" aria-label="Conversar no WhatsApp (nova aba)"><Icon name="whatsapp" /></a>
+                  <a href={whatsappHref('Olá, equipe da Nítiva! Quero consultar os horários disponíveis para atendimento.')} target="_blank" rel="noopener noreferrer" className="step-whatsapp" aria-label="Conversar no WhatsApp (nova aba)"><Icon name="whatsapp" /></a>
                 </div>
               </div>
             </div>

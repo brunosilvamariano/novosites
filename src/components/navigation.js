@@ -80,6 +80,12 @@ export function initializeNavigation(header) {
       return;
     }
 
+    if (compactNav.matches && event.target.closest('a.nav-quote')) {
+      trigger.focus({ preventScroll: true });
+      setMenu(false);
+      return;
+    }
+
     const link = event.target.closest('.logo[href^="#"], #site-navigation a[href^="#"]');
     if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const target = document.getElementById(link.hash.slice(1));

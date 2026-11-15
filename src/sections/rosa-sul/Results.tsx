@@ -1,5 +1,7 @@
 import { Icon } from '@/components/Icon'
 
+import { quoteHref } from '@/components/whatsapp'
+
 export function Results() {
   return (
     <section className="section courses" id="courses" aria-labelledby="results-title">
@@ -38,7 +40,7 @@ export function Results() {
               <div className="down-content">
                 <span className="author">Higienização de estofados</span>
                 <h3>Sofá de tecido</h3>
-                <div className="main-button gallery-quote"><a className="quote-cta" href="#contact" aria-label="Pedir orçamento: Sofá de tecido"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
+                <div className="main-button gallery-quote"><a className="quote-cta" href={quoteHref('Higienização de sofá de tecido')} target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento: Sofá de tecido"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
               </div>
             </div>
           </div>
@@ -52,7 +54,7 @@ export function Results() {
               <div className="down-content">
                 <span className="author">Higienização de colchões</span>
                 <h3>Limpeza de colchão</h3>
-                <div className="main-button gallery-quote"><a className="quote-cta" href="#contact" aria-label="Pedir orçamento: Limpeza de colchão"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
+                <div className="main-button gallery-quote"><a className="quote-cta" href={quoteHref('Higienização de colchão')} target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento: Limpeza de colchão"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
               </div>
             </div>
           </div>
@@ -66,7 +68,7 @@ export function Results() {
               <div className="down-content">
                 <span className="author">Higienização de tapetes</span>
                 <h3>Tapete de fibras</h3>
-                <div className="main-button gallery-quote"><a className="quote-cta" href="#contact" aria-label="Pedir orçamento: Tapete de fibras"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
+                <div className="main-button gallery-quote"><a className="quote-cta" href={quoteHref('Higienização de tapete de fibras')} target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento: Tapete de fibras"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
               </div>
             </div>
           </div>
@@ -80,7 +82,7 @@ export function Results() {
               <div className="down-content">
                 <span className="author">Higienização de tapetes</span>
                 <h3>Tapete de sala</h3>
-                <div className="main-button gallery-quote"><a className="quote-cta" href="#contact" aria-label="Pedir orçamento: Tapete de sala"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
+                <div className="main-button gallery-quote"><a className="quote-cta" href={quoteHref('Higienização de tapete de sala')} target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento: Tapete de sala"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
               </div>
             </div>
           </div>
@@ -94,7 +96,7 @@ export function Results() {
               <div className="down-content">
                 <span className="author">Higienização de estofados</span>
                 <h3>Sofá de três lugares</h3>
-                <div className="main-button gallery-quote"><a className="quote-cta" href="#contact" aria-label="Pedir orçamento: Sofá de três lugares"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
+                <div className="main-button gallery-quote"><a className="quote-cta" href={quoteHref('Higienização de sofá de três lugares')} target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento: Sofá de três lugares"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
               </div>
             </div>
           </div>
@@ -108,7 +110,7 @@ export function Results() {
               <div className="down-content">
                 <span className="author">Proteção de tecidos</span>
                 <h3>Impermeabilização de estofados</h3>
-                <div className="main-button gallery-quote"><a className="quote-cta" href="#contact" aria-label="Pedir orçamento: Impermeabilização de estofados"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
+                <div className="main-button gallery-quote"><a className="quote-cta" href={quoteHref('Impermeabilização de estofados')} target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento: Impermeabilização de estofados"><Icon name="whatsapp" /><span>Pedir orçamento</span></a></div>
               </div>
             </div>
           </div>

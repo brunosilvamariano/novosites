@@ -8,19 +8,3 @@ search.addEventListener('submit', (event) => {
   (filter || filters[0]).click();
   document.querySelector('#courses').scrollIntoView({ behavior: 'smooth' });
 });
-
-const contact = document.querySelector('#contact-form');
-contact.addEventListener('submit', (event) => {
-  event.preventDefault();
-  const fields = new FormData(contact);
-  const message = [
-    'Olá! Gostaria de pedir um orçamento.',
-    '',
-    `Nome: ${fields.get('name').trim()}`,
-    `Endereço: ${fields.get('address').trim()}`,
-    `Serviço: ${fields.get('service')}`,
-  ].join('\n');
-  const preview = document.querySelector('#quote-preview');
-  preview.hidden = false;
-  preview.textContent = message;
-});
