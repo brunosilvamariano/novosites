@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 950">
+  <path fill="#087eed" d="M0 0h1600v700a250 250 0 0 1-250 250H0Z"/>
+  <g fill="none" stroke="#fff">
+    <path stroke-opacity=".28" stroke-width="1.5" d="M155 420c80-40 112 70 188 58s90-66 142-47m520-280c80-40 112 70 188 58s90-66 142-47"/>
+    <path stroke-opacity=".16" d="M155 443c80-40 112 70 188 58s90-66 142-47m520-280c80-40 112 70 188 58s90-66 142-47"/>
+  </g>
+</svg>
