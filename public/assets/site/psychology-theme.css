@@ -1,0 +1,167 @@
+/* Giovanna Bini: scoped identity. The remaining sections keep their existing palette. */
+.header-carousel .carousel-text :is(h1, h2) .text-highlight { font-style: normal; }
+/* Social-button finish adapted from aarjaycreation/fluffy-owl-5 (MIT).
+   See src/site/licenses/uiverse-social-buttons.txt. */
+.header-socials { display: flex; align-items: center; justify-content: center; gap: 9px; }
+body > header .header-socials .header-social {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; flex: 0 0 34px; padding: 8px;
+  border: 0; border-radius: 0; background: #FFFFFF;
+  color: var(--social-brand); text-decoration: none;
+  box-shadow: 0 2px 5px -1px #32325D40, 0 1px 3px -1px #0000004D;
+  transition: transform .2s ease-in-out, background .2s ease-in-out, color .2s ease-in-out;
+}
+body > header .header-social--instagram { --social-brand: #CC39A4; }
+body > header .header-social--facebook { --social-brand: #0866FF; }
+body > header .header-social--whatsapp { --social-brand: #168544; }
+body > header .header-social--tiktok { --social-brand: #101014; }
+body > header .header-social .site-icon { width: 18px; height: 18px; flex-shrink: 0; stroke-width: 1.8; color: inherit !important; }
+body > header .header-social .header-social-label { display: none; }
+body > header .header-socials .header-social:is(:hover, :focus-visible) {
+  transform: scale(1.1); background: var(--social-brand); color: #FFFFFF;
+}
+body > header .header-socials a.header-social:focus-visible { outline: 2px solid var(--social-brand); outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  body > header .header-socials .header-social { transition: none; }
+}
+.mobile-languages .header-socials { margin-top: 14px; }
+body > header .header-tools { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
+body > header .header-tools .language-switch { margin: 0; gap: 5px; padding-left: 0; border-left: 0; }
+body > header .header-tools .language-switch a,
+body > header .header-tools .language-switch a[aria-current] {
+  width: 34px; min-width: 34px; height: 34px; min-height: 34px; padding: 6px;
+  border-radius: 0 !important; color: #304F50; background: transparent !important; box-shadow: none;
+  border: 1px solid transparent;
+}
+body > header .header-tools .language-switch a[aria-current] { border-color: #304F5060; background: #FFFFFF65 !important; }
+body > header .header-tools .language-switch a:hover { background: #FFFFFF90 !important; }
+body > header .header-tools .language-switch img { width: 22px; height: 15px; border-radius: 0; }
+.mobile-languages .header-tools { margin-top: 14px; }
+.mobile-languages .header-tools .header-socials { margin-top: 0; }
+body > header, .header-carousel {
+  /* Reference hues, with deeper shades for readable text and actions. */
+  --psychology-rose: #D7897F;
+  --psychology-peach: #F9B95C;
+  --psychology-mint: #96C7B3;
+  --psychology-lagoon: #639BA9;
+  --site-cobalt: #356574;
+  --site-cobaltDeep: #2C5260;
+  --site-navy: #2C494C;
+  --site-ink: #344E51;
+  --site-muted: #5C6E70;
+  --site-ice: #FFF8F4;
+  --site-bone: #E3EFE8;
+  --site-frost: #C5DED3;
+  --site-accent: #9D514A;
+  --glow-grad: linear-gradient(0deg, #305B69, #426F7D);
+  --glow-grad-light: linear-gradient(0deg, #F7E6DE, #FFF9F4);
+  --glow-shadow: 0 .5em 1.1em -.6em #639BA970;
+  --glow-shadow-hover: 0 .5em 1.2em -.5em #639BA990;
+  --glow-shadow-active: 0 .3em .8em -.5em #639BA970;
+  --glow-shadow-light: 0 .5em 1.1em -.6em #D7897F55;
+  --glow-shadow-light-hover: 0 .5em 1.2em -.5em #D7897F70;
+  --glow-shadow-light-active: 0 .3em .8em -.5em #D7897F55;
+}
+body > header .top-bar.bg-secondary { background: #FFF5EE !important; }
+body > header .top-bar, body > header .top-bar .text-white { color: #344E52 !important; }
+body > header > .bg-secondary { background: #D7897F !important; }
+body > header .navbar.bg-primary { background: #96C7B3 !important; border-color: #C5DED3; box-shadow: 0 7px 22px #639BA918; }
+body > header .navbar .dropdown-menu.bg-light { background: #B9D9CA !important; box-shadow: 0 16px 24px #35657418; }
+body > header .navbar .dropdown-item:hover, body > header .navbar .dropdown-item:focus { background: #F6DFD6; color: #2C494C; }
+body > header .top-bar .btn-square.bg-primary { border: 1px solid #F9B95C !important; box-shadow: 0 5px 14px #639BA933; }
+/* Calm, consistent information blocks, independent of the CTA button effects. */
+body > header .top-bar .header-info { align-items: center; gap: 12px; }
+body > header .top-bar .header-info .header-info-icon {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: #E8EDE5 !important;
+  border: 1px solid #748C7C40 !important;
+  box-shadow: inset 0 1px 0 #FFFFFFAA !important;
+}
+body > header .top-bar .header-info .header-info-icon .site-icon {
+  width: 19px; height: 19px; color: #48675F !important; stroke-width: 1.55;
+}
+body > header .top-bar .header-info-copy { min-width: 0; }
+body > header .top-bar .header-info-label {
+  font-family: var(--site-font-body); font-size: 12px; line-height: 1.5;
+  font-weight: 600; letter-spacing: .025em; color: #79665F !important;
+}
+body > header .top-bar .header-info-value {
+  display: block; margin-top: 2px; font-size: 14px; line-height: 1.4;
+  font-weight: 450; letter-spacing: -.01em; color: #304F50 !important;
+}
+body > header .site-brand--wordmark img { width: 265px; }
+[data-section="carousel"] .header-carousel { background: linear-gradient(120deg, #FFF8F2, #F7E7E1 55%, #E1EEE7) !important; }
+.header-carousel .carousel-text :is(h1, h2) { color: #2C494C; background: none; -webkit-text-fill-color: currentColor; }
+.header-carousel .carousel-text p { color: #526569; }
+.header-carousel .carousel-text .btn .icon-whatsapp { width: 22px; height: 22px; flex-shrink: 0; margin-right: 0; }
+.header-carousel .carousel-text :is(h1, h2) .text-highlight {
+  color: #845E58;
+  font-weight: inherit;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+@media (forced-colors: active) {
+  .header-carousel .carousel-text :is(h1, h2),
+  .header-carousel .carousel-text :is(h1, h2) .text-highlight {
+    background: none;
+    -webkit-text-fill-color: CanvasText;
+  }
+}
+.header-carousel .carousel-text p .text-highlight {
+  color: #356574;
+  font-weight: 650;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+.header-carousel .owl-nav button { background: #356574 !important; border-color: #96C7B3 !important; box-shadow: 0 4px 12px #639BA933 !important; }
+/* A gently undulating Bézier silhouette and separate botanical ornaments.
+   Decorations stay outside the mask and away from the face. */
+.header-carousel .hero-portrait { position: relative; isolation: isolate; padding: 8px; }
+.header-carousel .hero-portrait::before {
+  content: ''; position: absolute; z-index: 2; pointer-events: none;
+  inset: 8px;
+  background: url('/brand/giovanna-bini/hero-botanicals.svg') center / 100% 100% no-repeat;
+}
+.header-carousel .hero-portrait::after { content: none; }
+.header-carousel .carousel-img {
+  margin: 0;
+  --portrait-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M8 9C18 1 30 8 43 5S69 1 82 6S98 18 94 33S98 56 94 69S98 90 84 94S60 92 46 95S25 99 13 92S4 75 6 62S1 39 5 26S2 15 8 9Z'/%3E%3C/svg%3E");
+  -webkit-mask-image: var(--portrait-wave);
+  mask-image: var(--portrait-wave);
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.header-carousel .carousel-img > img { object-position: 50% 42%; }
+@media(max-width:991.98px) { body > header .site-brand--wordmark img { width: 230px; } }
+
+/* Paulo Melo Lopes — presentation identity, header and hero only. */
+body > header, .header-carousel {
+  --site-cobalt: #294A50; --site-navy: #263F43; --site-accent: #8C7658;
+  --glow-grad: linear-gradient(0deg, #263F43, #3C5E60);
+  --glow-grad-light: linear-gradient(0deg, #E8E8DE, #FAF9F4);
+}
+body > header .top-bar.bg-secondary { background: #F5F4EE !important; }
+body > header > .bg-secondary { background: #A8997E !important; }
+body > header .navbar.bg-primary, body > header .navbar .dropdown-menu.bg-light { background: #D2DDD6 !important; }
+body > header .site-brand--wordmark img { width: 290px; }
+[data-section="carousel"] .header-carousel { background: radial-gradient(ellipse at 90% 35%, #DEE5DD 0%, #F3F3EC 52%, #FAF9F4 100%) !important; }
+.header-carousel .carousel-text :is(h1,h2) { color: #263F43; font-size: clamp(2.6rem, 4.8vw, 4.8rem); line-height: 1.08; font-weight: 650; }
+.header-carousel .carousel-text :is(h1,h2) .text-highlight { color: #7D715C; }
+.header-carousel .carousel-text p { color: #536465; max-width: 35rem; }
+.header-carousel .carousel-text > .d-flex { flex-wrap: wrap; gap: 12px; }
+.header-carousel .carousel-text > .d-flex > .btn { margin: 0 !important; }
+.header-carousel .owl-nav { display: block; }
+.paulo-hero-art { min-height: clamp(320px, 40vw, 560px); display: grid; place-items: center; padding: 24px; }
+.paulo-hero-art-frame { width: min(100%, 400px); aspect-ratio: 4 / 5; border: 1px solid #8A9B8B55; border-radius: 48% 48% 0 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: linear-gradient(135deg, #FFFFFF65, #C7D5C54D); color: #60786C; box-shadow: 18px 20px 0 -1px #DDE3D780; }
+.paulo-hero-art-frame svg { width: 64%; height: auto; }
+.paulo-art-caption { margin-top: 20px; font-family: var(--site-font-body); font-size: 10px; letter-spacing: .24em; color: #526A60; }
+@media(max-width:991.98px) {
+  body > header .site-brand--wordmark img { width: 250px; }
+  .paulo-hero-art { min-height: 280px; padding: 20px 36px; }
+  .paulo-hero-art-frame { max-width: 270px; }
+}

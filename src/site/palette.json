@@ -1,0 +1,16 @@
+{
+  "cobalt": "#1F4BC1",
+  "cobaltDeep": "#183C9C",
+  "navy": "#0F1829",
+  "ice": "#F6F7F9",
+  "bone": "#E9EDF3",
+  "frost": "#DCE2EB",
+  "ink": "#1E2738",
+  "muted": "#5B6577",
+  "accent": "#B8954F",
+  "accentLight": "#D9BC7E",
+  "accentDeep": "#7A5F2A",
+  "onDark": "#A3ADBF",
+  "onCobalt": "#DCE4F7",
+  "accentSoft": "#E8D3A2"
+}

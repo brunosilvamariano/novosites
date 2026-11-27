@@ -1,0 +1,54 @@
+/* Paulo Melo Lopes: navy, slate blue, porcelain and muted bronze.
+   Scoped to the proposal header and hero; typography remains Bricolage / Geist. */
+body > header, .header-carousel {
+  --site-navy: #20384E;
+  --site-cobalt: #315D7A;
+  --site-cobaltDeep: #203F58;
+  --site-ink: #263F55;
+  --site-muted: #526778;
+  --site-accent: #8A7254;
+  --site-ice: #F4F7F9;
+  --site-bone: #E3EBF0;
+  --site-frost: #CCD9E2;
+  --glow-grad: linear-gradient(135deg, #203F58, #315D7A);
+  --glow-grad-light: linear-gradient(135deg, #FFFFFF, #F3F6F8);
+  --glow-shadow: 0 6px 16px -7px #203F583D;
+  --glow-shadow-hover: 0 8px 18px -7px #203F5850;
+  --glow-shadow-light: 0 3px 10px -6px #203F5820;
+  --glow-shadow-light-hover: 0 4px 12px -5px #203F5830;
+}
+body > header .top-bar.bg-secondary { background: #FAF8F3 !important; }
+body > header > .bg-secondary { background: #304E65 !important; }
+body > header .navbar.bg-primary {
+  background: #20384E !important; border-color: #304E65;
+  box-shadow: 0 6px 20px #20384E10;
+}
+body > header .navbar .navbar-nav .nav-link { color: #E9EFF3 !important; font-weight: 500; }
+body > header .navbar .navbar-nav .nav-link:is(:hover, :focus-visible, .active) { color: #DFC6A4 !important; }
+body > header .navbar .dropdown-menu.bg-light { background: #FAF8F3 !important; border: 1px solid #DCE3E7; box-shadow: 0 14px 30px #20384E20; }
+body > header .navbar .dropdown-item { color: #263F55; }
+body > header .navbar .dropdown-item:is(:hover, :focus) { color: #20384E; background: #E9EFF3; }
+body > header .navbar .h4,
+body > header .navbar.navbar-dark .navbar-toggler,
+body > header .navbar.navbar-dark .navbar-toggler .site-icon { color: #F4F7F9 !important; border-color: #FFFFFF40; }
+body > header .header-tools .language-switch a[aria-current] { border-color: #D4BE9B; background: #FFFFFF12 !important; }
+body > header .header-tools .language-switch a:hover { background: #FFFFFF20 !important; }
+body > header .mobile-languages .language-switch a[aria-current] { background: #E6EDF2 !important; border-color: #9BAFBD; }
+body > header .top-bar .header-info .header-info-icon { background: #EDF1F3 !important; border-color: #C9D5DD !important; }
+body > header .top-bar .header-info .header-info-icon .site-icon { color: #315D7A !important; }
+body > header .top-bar .header-info-label { color: #7A6853 !important; font-size: 11px; letter-spacing: .05em; }
+body > header .top-bar .header-info-value { color: #263F55 !important; }
+[data-section="carousel"] .header-carousel {
+  background: radial-gradient(ellipse at 91% 32%, #DDE8EF 0%, #EDF2F5 43%, #FAF9F5 82%) !important;
+}
+#main-content .header-carousel .carousel-text :is(h1,h2) {
+  font-family: var(--site-font-heading); color: #20384E;
+  font-weight: 650; letter-spacing: -.035em; line-height: 1.1;
+  background: none; -webkit-text-fill-color: currentColor;
+}
+#main-content .header-carousel .carousel-text :is(h1,h2) .text-highlight { color: #476A86; }
+#main-content .header-carousel .carousel-text p { color: #526778; line-height: 1.7; }
+#main-content .header-carousel .carousel-text p .text-highlight { color: #294D68; font-weight: 600; }
+.header-carousel .owl-nav button { background: #294D68 !important; border-color: #D8E3EB !important; box-shadow: 0 3px 9px #20384E22 !important; }
+.header-carousel .hero-portrait::before { background-image: url('/brand/paulo-melo-lopes/hero-botanicals.svg'); }
+

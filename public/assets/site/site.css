@@ -1,0 +1,564 @@
+:root {--site-cobalt:#1F4BC1;--site-cobaltDeep:#183C9C;--site-navy:#0F1829;--site-ice:#F6F7F9;--site-bone:#E9EDF3;--site-frost:#DCE2EB;--site-ink:#1E2738;--site-muted:#5B6577;--site-accent:#B8954F;--site-accentLight:#D9BC7E;--site-accentDeep:#7A5F2A;--site-onDark:#A3ADBF;--site-onCobalt:#DCE4F7;--site-accentSoft:#E8D3A2;}
+.site-brand { display: inline-flex; align-items: center; gap: .75rem; text-decoration: none; }
+.site-brand img { flex: 0 0 auto; }
+.site-brand--wordmark { padding: 7px 0; background: transparent; border-radius: 0; box-shadow: none; }
+.site-brand--wordmark img { display: block; width: 235px; height: auto; }
+@media (max-width: 991.98px) { .site-brand.site-brand--wordmark img { width: 210px; height: auto; } }
+.language-switch { display: flex; align-items: center; justify-content: center; gap: .4rem; margin-left: auto; }
+.language-switch a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: .3rem; color: var(--site-ink); font-weight: 700; text-decoration: none; }
+.language-switch a[aria-current] { text-decoration: underline; text-underline-offset: .4em; }
+.language-switch a { min-width: 38px; min-height: 34px; border: 1px solid transparent; border-radius: 7px; padding: 6px; transition: background .2s, border-color .2s; }
+.language-switch a img { display: block; width: 24px; height: 16px; object-fit: cover; border-radius: 2px; box-shadow: 0 1px 5px #0003; }
+.language-switch a[aria-current] { border-color: currentColor; background: #ffffff20; text-decoration: none; }
+.language-switch a:hover { background: #ffffff30; }
+.mobile-languages .language-switch { margin: .5rem auto 0; }
+.mobile-languages .language-switch a, .mobile-languages .language-switch span { color: #fff; }
+.footer .language-switch { margin: .75rem 0 0; justify-content: flex-start; }
+.footer .language-switch a, .footer .language-switch span { color: #fff; }
+.developer-credit { display: inline-flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+.developer-credit img { border-radius: 6px; }
+.skip-link { position: fixed; top: -100px; left: 1rem; z-index: 100000; padding: 1rem; background: var(--site-navy); color: white; }
+.skip-link:focus { top: 1rem; color: #fff; }
+:focus-visible { outline: 3px solid var(--site-cobalt); outline-offset: 4px; }
+.bg-secondary :focus-visible, .footer :focus-visible { outline-color: var(--site-accent); }
+.service-assessment { display: flex; flex-direction: column; width: 3.5rem; flex-shrink: 0; align-items: center; gap: 1rem; }
+.service-assessment span { writing-mode: vertical-rl; font-weight: 600; }
+.field-error { display: block; color: #9b1724; font-size: .9rem; margin-top: .3rem; }
+[aria-invalid="true"] { border-color: #9b1724; }
+.request-summary { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; }
+#consent { min-width: 22px; min-height: 22px; margin-top: .2rem; }
+.form-control { min-height: 48px; }
+.footer small { color: #fff; }
+.footer, .footer .btn-link { color: var(--site-frost); }
+.footer .btn-link { text-transform: none; }
+.navbar-toggler { min-width: 44px; min-height: 44px; }
+.owl-nav button { border: 0; padding: 0; }
+.btn, .nav-link { min-height: 44px; }
+.top-bar .h6 { font-family: var(--site-font-heading); font-weight: 700; }
+.contact-location { min-height: 300px; }
+
+/* SVG icons retain the dimensions and palette of the reference. */
+.site-icon { display:inline-block; width:1.25em; height:1.25em; vertical-align:-.2em; flex-shrink:0; }
+.site-icon.icon-lg { width:2rem; height:2rem; }
+.site-icon.icon-xl { width:3rem; height:3rem; }
+.site-icon.display-1 { width:5rem; height:5rem; }
+.btn-square .site-icon { vertical-align:middle; }
+.btn-play .site-icon { position:relative; z-index:3; width:24px; height:24px; color:#fff; fill:currentColor; }
+.footer .btn.btn-link::before { content:''; display:inline-block; width:14px; height:14px; vertical-align:-.1em; background:currentColor; mask:url('/icons/bi-chevron-right.svg') center/contain no-repeat; }
+.navbar .dropdown-toggle::after,.dropdown-toggle::after { content:''; font-family:inherit; border:0; width:14px; height:14px; vertical-align:-.1em; background:currentColor; mask:url('/icons/chevron-down.svg') center/contain no-repeat; }
+.donation-detail { min-width:0; width:100%; }
+.donation-progress > span { font-size:.8125rem; white-space:nowrap; }
+.service-reference-card { background:#fff; }
+.service-reference-card .donation-detail { display:flex; flex-direction:column; }
+.service-reference-card .donation-detail > .btn.w-100 { margin-top:auto; }
+.donate-form .btn-group { display:flex; flex-wrap:wrap; gap:4px; }
+.donate-form .btn-group > .btn { flex:1 0 auto; font-size:.875rem; }
+@media (max-width:575.98px) { .service-reference-card { padding:1rem!important; } .donation-item .donation-progress { margin-right:1rem!important; } }
+@media (max-width: 991.98px) {
+  .top-bar { height: auto; padding: 1rem; }
+  .nav-bar { padding: 0 1rem !important; }
+  .navbar-collapse .language-switch { justify-content: flex-start; padding: .5rem 0; }
+  .site-brand .display-5 { font-size: 2rem; }
+  .site-brand img { width: 42px; height: 42px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .wow { visibility: visible !important; }
+}
+
+/* ===== Nítiva premium palette: ice surfaces, cobalt actions, midnight anchors, champagne details ===== */
+body { color: var(--site-ink); background: #fff; }
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .display-1, .display-2, .display-3, .display-4, .display-5, .display-6 { color: var(--site-navy); }
+::selection { background: var(--site-cobalt); color: #fff; }
+
+/* Ice replaces the template's beige paper texture. */
+.header-carousel, .page-header, .service-title, .banner .banner-inner, .donate .donate-text, .testimonial-title {
+  background: linear-gradient(135deg, #FBFCFD 0%, var(--site-ice) 55%, var(--site-bone) 100%) !important;
+}
+.bg-light { background-color: var(--site-ice) !important; }
+
+/* Top bar and navigation */
+.top-bar.bg-secondary { background: var(--site-navy) !important; }
+.top-bar .site-brand .text-primary { color: #fff !important; }
+.top-bar .text-primary { color: var(--site-accent) !important; }
+.top-bar .btn-square.bg-primary { background: rgba(255,255,255,.08) !important; border: 1px solid rgba(184,149,79,.55); color: var(--site-accent); }
+.navbar.bg-primary { background: #fff !important; box-shadow: 0 10px 30px rgba(15,24,41,.08); border-bottom: 1px solid var(--site-frost); }
+.navbar .navbar-nav .nav-link { color: var(--site-ink); }
+.navbar .navbar-nav .nav-link:hover, .navbar .navbar-nav .nav-link.active { color: var(--site-cobalt); }
+.navbar.navbar-dark .navbar-toggler, .navbar.navbar-dark .navbar-toggler .site-icon { color: var(--site-navy) !important; border-color: var(--site-frost); }
+.navbar .language-switch a { color: var(--site-ink); }
+.navbar .language-switch a:hover { background: var(--site-ice); }
+.navbar .language-switch a[aria-current] { border-color: var(--site-frost); background: var(--site-ice); }
+.page-header .breadcrumb-item, .page-header .breadcrumb-item a { color: var(--site-cobalt); }
+
+/* Eyebrows and rating details in champagne */
+.section-title.text-primary { color: var(--site-accentDeep) !important; letter-spacing: .14em; }
+.section-title::before, .section-title::after { border-color: var(--site-accent) !important; }
+.testimonial-text .mb-2 .text-primary { color: var(--site-accent) !important; fill: currentColor; }
+
+/* Buttons */
+.btn-primary, .btn-primary:disabled, .btn-primary.disabled { color: #fff; background-color: var(--site-cobalt); border-color: var(--site-cobalt); }
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active { color: #fff; background-color: var(--site-cobaltDeep); border-color: var(--site-cobaltDeep); }
+.btn-primary:focus, .btn-primary:active:focus { box-shadow: 0 0 0 .25rem rgba(31,75,193,.3); }
+.btn-secondary:hover, .btn-secondary:focus, .btn-secondary:active { color: #fff; background-color: #273A62; border-color: #273A62; }
+.btn-secondary:focus, .btn-secondary:active:focus { box-shadow: 0 0 0 .25rem rgba(15,24,41,.3); }
+.btn-outline-primary:hover, .btn-outline-primary:active { color: #fff; }
+.btn { transition: background-color .25s ease, border-color .25s ease, color .25s ease, box-shadow .25s ease; }
+.form-control:focus, .form-select:focus { border-color: var(--site-cobalt); box-shadow: 0 0 0 .25rem rgba(31,75,193,.15); }
+
+/* Midnight bands: large colour blocks use navy, cobalt stays for actions */
+.container-fluid.bg-primary, .donate-form.bg-primary { background: var(--site-navy) !important; }
+.container-fluid.bg-primary h2, .container-fluid.bg-primary h3, .container-fluid.bg-primary .display-6 { color: #fff; }
+.container-fluid.bg-primary p { color: var(--site-frost); }
+.container-fluid.bg-primary .bg-secondary { background: var(--site-cobalt) !important; }
+.container-fluid.bg-primary .form-control { background: #fff; color: var(--site-ink); }
+.container-fluid.bg-primary .btn-lg-square, .container-fluid.bg-primary .btn-lg-square .site-icon { color: var(--site-cobalt) !important; }
+.btn-play:before, .btn-play:after { background: var(--site-cobalt); }
+.donate .donate-form .form-control { background: #fff; color: var(--site-ink); }
+.donate .donate-form .form-floating > label { color: var(--site-muted); }
+.donate .donate-form .btn-group .btn { background: rgba(255,255,255,.06); border: 1px solid rgba(220,226,235,.35); color: #fff; }
+.donate .donate-form .btn-group .btn-check:checked + .btn, .donate .donate-form .btn-group .btn:hover { background: #fff; border-color: #fff; color: var(--site-navy); }
+.donate-form .btn-secondary { background: var(--site-cobalt); border-color: var(--site-cobalt); }
+.donate-form .btn-secondary:hover { background: var(--site-cobaltDeep); border-color: var(--site-cobaltDeep); }
+
+/* Highlight tiles (numbers) */
+.bg-primary .text-dark, .bg-primary [data-toggle="counter-up"], .bg-secondary [data-toggle="counter-up"] { color: #fff !important; }
+.bg-secondary .text-primary { color: var(--site-accent) !important; }
+.bg-primary .site-icon, .bg-primary .text-secondary { color: #fff !important; }
+
+/* Footer */
+.footer { background: linear-gradient(rgba(15,24,41,.97), rgba(15,24,41,.97)), url("/assets/site/img/bg-footer.jpg") center center / cover no-repeat !important; }
+.footer .btn.btn-link { color: var(--site-frost); text-transform: none; }
+.footer .btn.btn-link:hover, .footer a:hover { color: #fff; }
+.footer .text-primary { color: var(--site-accent) !important; }
+.footer .copyright { border-top-color: rgba(220,226,235,.15) !important; }
+
+/* Navigation fits three languages on small desktops without wrapping or horizontal scroll. */
+@media (max-width: 991.98px) { .navbar .navbar-nav { border-top-color: var(--site-frost); } }
+@media (min-width: 992px) { .navbar .navbar-nav .nav-link { white-space: nowrap; } }
+@media (min-width: 992px) and (max-width: 1399.98px) {
+  .top-bar, .nav-bar { padding-left: 2rem; padding-right: 2rem; }
+  .navbar .navbar-nav .nav-link { margin-right: 20px; font-size: 16px; }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .top-bar, .nav-bar { padding-left: 1rem; padding-right: 1rem; }
+  .navbar .navbar-nav .nav-link { margin-right: 14px; font-size: 15px; }
+  .navbar .dropdown-toggle::after { margin-left: 4px; }
+  .navbar .language-switch { gap: .15rem; }
+  .navbar .language-switch a { min-width: 34px; padding: 4px; }
+  .top-bar .h6, .top-bar .h6 + span, .top-bar a.text-white { font-size: .85rem; }
+}
+
+/* On small screens the hero arrows sit side by side below the slide instead of covering the buttons. */
+@media (max-width: 991.98px) {
+}
+
+/* Hero carousel arrows: white icon on cobalt, deeper cobalt on hover and focus. */
+.header-carousel .owl-nav .owl-prev, .header-carousel .owl-nav .owl-next { color: #fff; transition: background-color .25s ease; }
+.header-carousel .owl-nav .owl-prev:hover, .header-carousel .owl-nav .owl-next:hover,
+.header-carousel .owl-nav .owl-prev:focus-visible, .header-carousel .owl-nav .owl-next:focus-visible { background: var(--site-cobaltDeep); color: #fff; }
+
+/* Dropdown toggles keep the navigation colours in every state (Bootstrap's dark-navbar "show" state painted them white). */
+.navbar .navbar-nav .nav-link.show, .navbar .navbar-nav .nav-link:focus { color: var(--site-ink); }
+.navbar .navbar-nav .nav-link.show:hover, .navbar .navbar-nav .nav-item:hover > .nav-link, .navbar .navbar-nav .nav-link:focus-visible { color: var(--site-cobalt); }
+@media (min-width: 992px) {
+  .navbar .nav-item:has(:focus-visible) .dropdown-menu { top: 100%; visibility: visible; opacity: 1; }
+}
+
+/* Social links and the phone number */
+.navbar-end { display: flex; align-items: center; gap: 1rem; margin-left: auto; }
+.nav-socials { gap: .25rem; align-items: center; padding-right: 1rem; border-right: 1px solid var(--site-frost); }
+.nav-social { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; color: var(--site-ink); transition: color .2s ease, background-color .2s ease; }
+.nav-social:hover, .nav-social:focus-visible { color: var(--site-cobalt); background: var(--site-ice); }
+.nav-social .site-icon, .navbar.bg-primary .nav-social .site-icon { width: 20px; height: 20px; color: inherit !important; }
+.footer .footer-phone { color: inherit; text-decoration: none; }
+.footer .footer-phone:hover { color: #fff; }
+
+/* Reference finish: a straight image tile with a quiet, downward shadow. */
+.header-carousel .carousel-img {
+  isolation: isolate;
+  width: 100%;
+  margin-inline: auto;
+  border: 0;
+  border-radius: 0;
+  background: var(--site-ice);
+  box-shadow: 0 16px 24px -12px rgba(15,24,41,.32), 0 3px 7px rgba(15,24,41,.09);
+  transform: none;
+}
+.header-carousel .carousel-img::after {
+  content: none;
+}
+.header-carousel .carousel-img > img {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 42vw, 620px);
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+.carousel-text .btn { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; }
+.carousel-text .btn .site-icon { width: 20px; height: 20px; stroke-width: 1.7; }
+#servicos { scroll-margin-top: 100px; }
+
+/* Dropdown finish only; the header's structure, spacing and palette stay intact. */
+.navbar .dropdown-menu.bg-light {
+  min-width: 240px;
+  padding: 10px 8px 14px;
+  border: 1px solid var(--site-frost);
+  border-top: 0;
+  border-radius: 0 0 26px 26px;
+  background: var(--site-ice) !important;
+  box-shadow: 0 20px 38px -18px rgba(15,24,41,.28), 0 3px 8px rgba(15,24,41,.04);
+}
+.navbar .dropdown-menu .dropdown-item {
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: var(--site-ink);
+  white-space: normal;
+  line-height: 1.35;
+  transition: color .2s ease, background-color .2s ease;
+}
+.navbar .dropdown-menu .dropdown-item:hover,
+.navbar .dropdown-menu .dropdown-item:focus-visible {
+  color: var(--site-cobalt);
+  background: #fff;
+}
+.navbar .dropdown-menu .dropdown-item.active,
+.navbar .dropdown-menu .dropdown-item:active { color: #fff; background: var(--site-cobalt); }
+.navbar .dropdown-menu .dropdown-divider { margin: 7px 12px; border-color: var(--site-frost); }
+.navbar .dropdown-toggle::after { transition: transform .22s ease; }
+@media (min-width: 992px) {
+  .navbar .nav-item .dropdown-menu {
+    left: -10px;
+    top: 100%;
+    max-height: min(70vh, 620px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    transform: translateY(9px) scale(.985);
+    transform-origin: top center;
+    pointer-events: none;
+    transition: opacity .22s ease, visibility .22s ease, transform .22s cubic-bezier(.2,.7,.2,1);
+  }
+  .navbar .nav-item:hover > .dropdown-menu,
+  .navbar .nav-item:has(:focus-visible) > .dropdown-menu,
+  .navbar .nav-item > .dropdown-menu.show {
+    top: 100%;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+  }
+  .navbar .nav-item.dropdown:hover > .dropdown-toggle,
+  .navbar .nav-item.dropdown:has(:focus-visible) > .dropdown-toggle {
+    border-radius: 12px 12px 0 0;
+    background: var(--site-ice);
+    box-shadow: -10px 0 0 var(--site-ice), 10px 0 0 var(--site-ice);
+  }
+  .navbar .nav-item.dropdown:hover > .dropdown-toggle::after,
+  .navbar .nav-item.dropdown:has(:focus-visible) > .dropdown-toggle::after { transform: rotate(180deg); }
+}
+@media (max-width: 991.98px) {
+  .header-carousel .carousel-img { width: 100%; margin: 4px 0 18px; }
+  .header-carousel .carousel-img > img { height: clamp(320px, 42vw, 620px); }
+  .navbar .dropdown-menu.bg-light { margin: 0 0 10px !important; min-width: 0; box-shadow: 0 8px 20px -14px rgba(15,24,41,.25); }
+  .navbar .dropdown-toggle[aria-expanded="true"]::after { transform: rotate(180deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .header-carousel .carousel-img { transform: none; }
+  .navbar .nav-item .dropdown-menu, .navbar .dropdown-toggle::after { transition: none; }
+}
+
+
+/* Typography: Bricolage Grotesque for headings, Geist for paragraphs and interface text. */
+:root {
+  --site-font-heading: "Bricolage Grotesque", "Josefin Sans", system-ui, sans-serif;
+  --site-font-body: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+body, .tooltip, .popover, .btn, .form-control, .form-select, input, textarea, select, button { font-family: var(--site-font-body); }
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6,
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
+  font-family: var(--site-font-heading); font-optical-sizing: auto; letter-spacing: -.015em;
+}
+h1, .h1, .display-1, .display-2, .display-3, .display-4 { font-weight: 800; letter-spacing: -.025em; }
+h2, .h2, .display-5, .display-6 { font-weight: 700; }
+h3, .h3, h4, .h4, h5, .h5, h6, .h6 { font-weight: 600; }
+
+/* =====================================================================
+   Identity "Noite e pérola" — colours only; shapes, spacing and type sizes stay as designed.
+   Surfaces: pearl (--site-ice) and mist (--site-bone) alternate; navy bands and the midnight footer anchor the page.
+   Text: midnight headings, slate body. Action: navy. Gold is only a detail (eyebrows, stars, accents on dark).
+   ===================================================================== */
+body { background: var(--site-ice); color: var(--site-muted); }
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, .display-1, .display-2, .display-3, .display-4, .display-5, .display-6 { color: var(--site-navy); }
+a.h3, a.h4, a.h5 { color: var(--site-navy); }
+a.h3:hover, a.h4:hover, a.h5:hover { color: var(--site-cobalt); }
+::selection { background: var(--site-cobalt); color: #fff; }
+:focus-visible { outline-color: var(--site-cobalt); }
+
+/* Section backgrounds */
+[data-section="carousel"] .header-carousel { background: linear-gradient(160deg, #FBFCFD 0%, var(--site-ice) 55%, var(--site-bone) 100%) !important; }
+[data-section="about"], [data-section="features"], [data-section="banner"], [data-section="team"], [data-section="donate"] { background: var(--site-ice); }
+[data-section="service"], [data-section="donation"], [data-section="event"], [data-section="testimonial"] { background: var(--site-bone); }
+[data-section="video"], [data-section="newsletter"] { background: var(--site-cobalt) !important; }
+.page-header { background: linear-gradient(160deg, #FBFCFD 0%, var(--site-bone) 100%) !important; }
+.section-title.text-primary { color: var(--site-accentDeep) !important; }
+.section-title::before, .section-title::after { border-color: var(--site-accent) !important; }
+.section-title.bg-white { background-color: var(--site-ice) !important; }
+[data-section="service"] .section-title.bg-white, [data-section="donation"] .section-title.bg-white,
+[data-section="event"] .section-title.bg-white, [data-section="testimonial"] .section-title.bg-white { background-color: var(--site-bone) !important; }
+.about-img::before, .about-img::after { background: var(--site-ice) !important; }
+
+/* Buttons: navy for the main action, mist with navy text for the second */
+.btn-primary, .btn-primary:disabled, .btn-primary.disabled { color: #fff; background-color: var(--site-cobalt); border-color: var(--site-cobalt); }
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active { color: #fff; background-color: var(--site-cobaltDeep); border-color: var(--site-cobaltDeep); }
+.btn-primary:focus, .btn-primary:active:focus { box-shadow: 0 0 0 .25rem rgba(31,75,193,.22); }
+.btn-secondary { color: var(--site-cobalt); background-color: var(--site-bone); border-color: var(--site-bone); }
+.btn-secondary:hover, .btn-secondary:focus, .btn-secondary:active { color: #fff; background-color: var(--site-cobalt); border-color: var(--site-cobalt); }
+.btn-sm.btn-secondary { color: #fff; background-color: var(--site-cobalt); border-color: var(--site-cobalt); }
+.back-to-top.btn-primary { color: #fff; }
+
+/* Icons: navy on light surfaces, gold on dark ones */
+.site-icon.text-primary, .text-primary .site-icon { color: var(--site-cobalt) !important; }
+.btn-square.bg-primary, .flex-shrink-0.btn-square.bg-primary { background: var(--site-bone) !important; color: var(--site-cobalt); }
+.btn-square.bg-primary .site-icon { color: var(--site-cobalt) !important; }
+
+/* Cards */
+.donation-item, .event-item, .team-item, .service-item, .service-reference-card { background: #fff; }
+.event-item .bg-light, .donation-item .bg-light, .team-item .bg-light { background: var(--site-ice) !important; }
+.event-item .bg-light p { color: var(--site-muted); }
+.donation-progress h6 { color: var(--site-navy); }
+.donation-progress > span { color: var(--site-muted); }
+.donation-item .progress { background-color: var(--site-bone); }
+.donation-item .progress .progress-bar, .progress .progress-bar.bg-secondary { background-color: var(--site-cobalt) !important; }
+.donation-item .progress .progress-bar span { color: #fff; }
+
+/* Highlight tiles: navy family with gold icons */
+.bg-primary.text-center, .h-100.bg-primary { background: var(--site-cobalt) !important; }
+.bg-secondary.text-center, .h-100.bg-secondary { background: var(--site-navy) !important; }
+.bg-primary .site-icon, .bg-secondary .site-icon, .bg-primary .text-secondary { color: var(--site-accentLight) !important; }
+.bg-primary .text-dark, .bg-primary [data-toggle="counter-up"], .bg-secondary [data-toggle="counter-up"] { color: #fff !important; }
+.bg-primary span { color: var(--site-onCobalt); }
+.bg-secondary span { color: var(--site-onDark); }
+
+/* Dark bands (video, newsletter, quote form) */
+.container-fluid.bg-primary, .donate-form.bg-primary { background: var(--site-cobalt) !important; }
+.container-fluid.bg-primary h2, .container-fluid.bg-primary h3, .container-fluid.bg-primary .display-6, .donate-form h2, .donate-form h3 { color: #fff; }
+.container-fluid.bg-primary p, .donate-form p { color: var(--site-onCobalt); }
+.container-fluid.bg-primary .bg-secondary { background: var(--site-navy) !important; }
+.container-fluid.bg-primary .bg-secondary .text-white { color: var(--site-accentSoft) !important; }
+.btn-play:before, .btn-play:after { background: var(--site-accentLight); }
+.btn-play .site-icon { color: var(--site-navy) !important; }
+.container-fluid.bg-primary .form-control { background: #fff; color: var(--site-ink); }
+.container-fluid.bg-primary .btn-lg-square, .container-fluid.bg-primary .btn-lg-square .site-icon { color: var(--site-cobalt) !important; }
+.donate .donate-form .btn-group .btn { background: rgba(255,255,255,.06); border-color: rgba(220,226,235,.3); color: #fff; }
+.donate .donate-form .btn-group .btn-check:checked + .btn, .donate .donate-form .btn-group .btn:hover { background: #fff; border-color: #fff; color: var(--site-cobalt); }
+.donate .donate-form .btn-secondary, .donate-form .btn-secondary { background: var(--site-accentLight); border-color: var(--site-accentLight); color: var(--site-navy); }
+.donate .donate-form .btn-secondary:hover, .donate-form .btn-secondary:hover { background: #fff; border-color: #fff; color: var(--site-navy); }
+.donate .donate-text { background: #fff !important; }
+
+/* Banner corners: navy and gold */
+.banner .banner-inner { background: #fff !important; }
+.banner .banner-inner::before { border-top-color: var(--site-cobalt) !important; }
+.banner .banner-inner::after { border-bottom-color: var(--site-accentLight) !important; }
+
+/* Testimonials */
+.testimonial-title { background: transparent !important; }
+.testimonial-text .mb-2 .site-icon, .testimonial-text .mb-2 .text-primary { color: var(--site-accent) !important; fill: currentColor; }
+.testimonial-img::before { background: var(--site-cobalt) !important; }
+.testimonial-carousel .owl-prev, .testimonial-carousel .owl-next { background: var(--site-cobalt); color: #fff; }
+.testimonial-carousel .owl-prev:hover, .testimonial-carousel .owl-next:hover { background: var(--site-accentLight); color: var(--site-navy); }
+
+/* Hero */
+.header-carousel .owl-nav .owl-prev, .header-carousel .owl-nav .owl-next { background: var(--site-cobalt); color: #fff; }
+.header-carousel .owl-nav .owl-prev:hover, .header-carousel .owl-nav .owl-next:hover,
+.header-carousel .owl-nav .owl-prev:focus-visible, .header-carousel .owl-nav .owl-next:focus-visible { background: var(--site-cobaltDeep); color: #fff; }
+.header-carousel .carousel-text p { color: var(--site-muted); }
+
+/* Top bar and footer: midnight with gold labels and slate text */
+.top-bar.bg-secondary { background: var(--site-navy) !important; }
+.top-bar .text-primary { color: var(--site-accentLight) !important; }
+.top-bar .btn-square.bg-primary { background: transparent !important; border: 1px solid rgba(217,188,126,.45); }
+.top-bar .btn-square .site-icon { color: var(--site-accentLight) !important; }
+.footer { background: var(--site-navy) !important; color: var(--site-onDark); }
+.footer h2, .footer h4, .footer .text-light { color: #fff !important; }
+.footer .btn.btn-link, .footer p, .footer .footer-phone { color: var(--site-onDark); }
+.footer .btn.btn-link:hover, .footer a:hover { color: #fff; }
+.footer .btn.btn-square.btn-primary { background: var(--site-cobalt); border-color: var(--site-cobalt); color: #fff; }
+.footer .btn.btn-square.btn-primary:hover { background: var(--site-accentLight); border-color: var(--site-accentLight); color: var(--site-navy); }
+.footer .copyright { border-top-color: rgba(163,173,191,.18) !important; }
+
+/* Gradient headings (midnight to cobalt) on light surfaces; dark bands keep solid white titles. */
+:is(h1, h2, h3, h4):is(.display-1, .display-2, .display-3, .display-4, .display-5, .display-6) {
+  display: inline-block;
+  background-image: linear-gradient(100deg, var(--site-navy) 0%, var(--site-cobalt) 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: var(--site-navy);
+}
+.container-fluid.bg-primary :is(.display-1,.display-2,.display-3,.display-4,.display-5,.display-6),
+.bg-primary :is(.display-1,.display-2,.display-3,.display-4,.display-5,.display-6),
+.bg-secondary :is(.display-1,.display-2,.display-3,.display-4,.display-5,.display-6),
+.donate-form :is(.display-1,.display-2,.display-3,.display-4,.display-5,.display-6),
+.footer :is(.display-1,.display-2,.display-3,.display-4,.display-5,.display-6),
+.text-white:is(.display-1,.display-2,.display-3,.display-4,.display-5,.display-6) {
+  background-image: none; -webkit-text-fill-color: currentColor; color: #fff;
+}
+/* Key information inside paragraphs */
+.text-highlight { color: var(--site-cobalt); font-weight: 600; }
+.container-fluid.bg-primary .text-highlight, .bg-primary .text-highlight, .bg-secondary .text-highlight, .donate-form .text-highlight, .footer .text-highlight { color: var(--site-accentSoft); }
+
+/* From Uiverse.io by vinodjangid07 - https://uiverse.io/vinodjangid07/lazy-treefrog-54
+   MIT License, Copyright (c) adamgiebl, adamgiebl (Adam Giebl), vinodjangid07 (Vinod Jangid)
+   Adapted to the site's cobalt palette: pill shape, vertical gradient and a coloured glow underneath.
+   Applied to every call to action, the top-bar contact icons and the language flags. */
+:root {
+  --glow-grad: linear-gradient(0deg, #1F4BC1 0%, #6F8FE8 100%);
+  --glow-shadow: 0 .7em 1.5em -.5em #8CA5F0;
+  --glow-shadow-hover: 0 .5em 1.5em -.5em #4F78E0;
+  --glow-shadow-active: 0 .3em 1em -.5em #6E8FE8;
+  --glow-grad-light: linear-gradient(0deg, #DCE3F2 0%, #FFFFFF 100%);
+  --glow-shadow-light: 0 .7em 1.5em -.5em #B9C7E6;
+  --glow-shadow-light-hover: 0 .5em 1.5em -.5em #93A8D9;
+  --glow-shadow-light-active: 0 .3em 1em -.5em #A6B7DF;
+}
+
+/* Calls to action */
+:is(.btn-primary, .btn-secondary):not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top) {
+  display: inline-flex; align-items: center; justify-content: center;
+  font-family: inherit; font-weight: 500; letter-spacing: .05em;
+  padding: .8em 1.5em .8em 1.2em;
+  color: #fff !important; background: var(--glow-grad) !important; border: none !important; border-radius: 20em !important;
+  box-shadow: var(--glow-shadow) !important;
+  transition: box-shadow .25s ease;
+}
+:is(.btn-primary, .btn-secondary):not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top) :is(svg, .site-icon) { margin-right: 8px; }
+:is(.btn-primary, .btn-secondary):not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top):hover, :is(.btn-primary, .btn-secondary):not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top):focus { box-shadow: var(--glow-shadow-hover) !important; }
+:is(.btn-primary, .btn-secondary):not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top):active { box-shadow: var(--glow-shadow-active) !important; }
+:is(.btn-primary, .btn-secondary):not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top):focus-visible { outline: 2px solid var(--site-cobalt); outline-offset: 3px; }
+/* Second action: same shape and glow, light gradient with cobalt text */
+.btn-secondary:not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top) {
+  color: var(--site-cobalt) !important; background: var(--glow-grad-light) !important; box-shadow: var(--glow-shadow-light) !important;
+}
+.btn-secondary:not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top):hover, .btn-secondary:not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top):focus { box-shadow: var(--glow-shadow-light-hover) !important; }
+.btn-secondary:not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top):active { box-shadow: var(--glow-shadow-light-active) !important; }
+/* On cobalt or midnight surfaces every action uses the light version so it stands out */
+:is(.container-fluid.bg-primary, .bg-primary, .bg-secondary, .donate-form, .footer) :is(.btn-primary, .btn-secondary):not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top) { color: var(--site-cobalt) !important; background: var(--glow-grad-light) !important; box-shadow: 0 .7em 1.5em -.5em rgba(0,0,0,.45) !important; }
+:is(.container-fluid.bg-primary, .bg-primary, .bg-secondary, .donate-form, .footer) :is(.btn-primary, .btn-secondary):not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top):hover, :is(.container-fluid.bg-primary, .bg-primary, .bg-secondary, .donate-form, .footer) :is(.btn-primary, .btn-secondary):not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top):focus { box-shadow: 0 .5em 1.5em -.5em rgba(0,0,0,.6) !important; }
+:is(.container-fluid.bg-primary, .bg-primary, .bg-secondary, .donate-form, .footer) :is(.btn-primary, .btn-secondary):not(.btn-square):not(.btn-lg-square):not(.btn-sm):not(.position-absolute):not(.dropdown-toggle):not(.back-to-top):active { box-shadow: 0 .3em 1em -.5em rgba(0,0,0,.5) !important; }
+/* Item-type toggles in the quote form: separate rounded chips */
+.donate-form .btn-group > .btn { border-radius: 20em !important; }
+
+/* Top-bar contact icons: cobalt gradient circles with a white icon and the same glow */
+.top-bar .btn-square.bg-primary {
+  width: 44px; height: 44px; border: 0 !important; border-radius: 50% !important;
+  background: var(--glow-grad) !important; box-shadow: 0 .7em 1.5em -.5em rgba(79,120,224,.75);
+  transition: box-shadow .25s ease;
+}
+.top-bar .btn-square.bg-primary .site-icon { color: #fff !important; }
+.top-bar .d-flex:hover > .btn-square.bg-primary { box-shadow: 0 .5em 1.5em -.5em rgba(111,143,232,.95); }
+
+/* Language flags: round chips; the current language uses the cobalt gradient, the others the light one */
+.language-switch { gap: .6rem; }
+.language-switch a {
+  width: 40px; height: 40px; min-width: 40px; min-height: 40px; padding: 0; border: 0 !important; border-radius: 50% !important;
+  background: var(--glow-grad-light) !important; box-shadow: var(--glow-shadow-light);
+  transition: box-shadow .25s ease;
+}
+.language-switch a img { width: 22px; height: 15px; border-radius: 2px; box-shadow: none; }
+.language-switch a:hover, .language-switch a:focus { box-shadow: var(--glow-shadow-light-hover); }
+.language-switch a:active { box-shadow: var(--glow-shadow-light-active); }
+.language-switch a[aria-current] { background: var(--glow-grad) !important; box-shadow: var(--glow-shadow); }
+.language-switch a[aria-current]:hover { box-shadow: var(--glow-shadow-hover); }
+.mobile-languages .language-switch a:not([aria-current]), .footer .language-switch a:not([aria-current]) { box-shadow: 0 .7em 1.5em -.5em rgba(0,0,0,.5); }
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar .language-switch { gap: .4rem; }
+  .navbar .language-switch a { width: 36px; height: 36px; min-width: 36px; min-height: 36px; padding: 0; }
+}
+/* Full-width actions inside narrow cards keep their label on one line where it fits. */
+:is(.btn-primary, .btn-secondary).w-100 { padding-left: .9em !important; padding-right: .9em !important; letter-spacing: .02em !important; }
+
+/* =====================================================================
+   Hero slide change: a slow cross-fade, then the text rises line by line while the photo settles.
+   Text and photo use transitions (not animations) so Owl Carousel's animationend handling is untouched.
+   ===================================================================== */
+@keyframes heroFadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes heroFadeOut { from { opacity: 1; } to { opacity: 0; } }
+.header-carousel .animated.heroFadeIn, .header-carousel .animated.heroFadeOut {
+  animation-duration: 1.1s; animation-timing-function: cubic-bezier(.22,.61,.36,1); animation-fill-mode: both;
+}
+.header-carousel .heroFadeIn { animation-name: heroFadeIn; }
+.header-carousel .heroFadeOut { animation-name: heroFadeOut; }
+.header-carousel .carousel-img { overflow: hidden; }
+/* Leaving: text fades up quickly */
+.header-carousel .owl-item .carousel-text > * { opacity: 0; transform: translateY(-12px); transition: opacity .4s ease, transform .4s ease; }
+/* Arriving: text rises in sequence */
+.header-carousel .owl-item.active .carousel-text > * { opacity: 1; transform: none; transition: opacity .9s cubic-bezier(.22,.61,.36,1), transform .9s cubic-bezier(.22,.61,.36,1); }
+.header-carousel .owl-item.active .carousel-text > :nth-child(1) { transition-delay: .5s; }
+.header-carousel .owl-item.active .carousel-text > :nth-child(2) { transition-delay: .65s; }
+.header-carousel .owl-item.active .carousel-text > :nth-child(3) { transition-delay: .8s; }
+/* Photo settles from a gentle zoom */
+.header-carousel .owl-item .carousel-img > img { transform: scale(1.07); transform-origin: 60% 40%; transition: transform 1.8s cubic-bezier(.22,.61,.36,1); }
+.header-carousel .owl-item.active .carousel-img > img { transform: scale(1); }
+@media (prefers-reduced-motion: reduce) {
+  .header-carousel .owl-item .carousel-text > *, .header-carousel .owl-item.active .carousel-text > * { opacity: 1; transform: none; transition: none; }
+  .header-carousel .owl-item .carousel-img > img { transform: none; transition: none; }
+  .header-carousel .animated.heroFadeIn, .header-carousel .animated.heroFadeOut { animation-duration: .01s; }
+}
+
+/* =====================================================================
+   Hero arrows: half-pill tabs fixed to the left and right edges, vertically centred (bottom corners on small screens).
+   ===================================================================== */
+.header-carousel { position: relative; }
+.header-carousel .owl-nav { position: static !important; top: auto; left: auto; transform: none !important; margin: 0; }
+.header-carousel .owl-nav .owl-prev, .header-carousel .owl-nav .owl-next {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 5;
+  width: 3rem; height: 3rem; margin: 0 !important; border: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--site-cobalt) !important; color: #fff !important; opacity: .8; cursor: pointer;
+  transition: opacity .2s ease;
+}
+.header-carousel .owl-nav .owl-prev { left: 0; border-radius: 0 2rem 2rem 0 !important; }
+.header-carousel .owl-nav .owl-next { right: 0; border-radius: 2rem 0 0 2rem !important; }
+.header-carousel .owl-nav .owl-prev:hover, .header-carousel .owl-nav .owl-next:hover { opacity: 1; background: var(--site-cobalt) !important; }
+.header-carousel .owl-nav .owl-prev:focus-visible, .header-carousel .owl-nav .owl-next:focus-visible { opacity: 1; outline: 2px solid var(--site-cobalt); outline-offset: 3px; }
+.header-carousel .owl-nav .site-icon { width: 22px; height: 22px; }
+/* Stacked layout: arrows sit at the vertical centre of the photo (position set by interactions.js). */
+@media (max-width: 991.98px) {
+  .header-carousel .owl-nav .owl-prev, .header-carousel .owl-nav .owl-next { top: var(--hero-arrow-top, 50%); bottom: auto; transform: translateY(-50%); }
+}
+
+/* =====================================================================
+   Responsive call-to-action pairs: labels never break inside the pill; when space runs out the buttons wrap,
+   and on phones they take the full width.
+   ===================================================================== */
+.d-flex:not(.flex-column):has(> .btn:not(.btn-square):not(.btn-lg-square) + .btn:not(.btn-square):not(.btn-lg-square)) { flex-wrap: wrap; gap: 1rem; }
+.d-flex:not(.flex-column):has(> .btn:not(.btn-square):not(.btn-lg-square) + .btn:not(.btn-square):not(.btn-lg-square)) > .btn { margin-right: 0 !important; white-space: nowrap; }
+@media (max-width: 575.98px) {
+  .d-flex:not(.flex-column):has(> .btn:not(.btn-square):not(.btn-lg-square) + .btn:not(.btn-square):not(.btn-lg-square)) > .btn { flex: 1 1 100%; }
+}
+
+/* Header bar: same finish as the secondary call to action ("Fale connosco"): light vertical gradient and a soft cobalt glow.
+   The existing bottom border and the bar's shape stay as they were. */
+.navbar.bg-primary {
+  background: var(--glow-grad-light) !important;
+  box-shadow: 0 .9em 1.6em -.9em #B9C7E6 !important;
+}
+
+/* Submenu icons: fine line icons in a soft rounded tile; the tile turns cobalt when the item is hovered or active. */
+.navbar .dropdown-menu .dropdown-item { gap: 12px; white-space: nowrap; }
+@media (min-width: 992px) { .navbar .dropdown-menu.bg-light { min-width: 290px; } }
+.navbar .dropdown-menu .dropdown-item .nav-ico {
+  box-sizing: content-box; width: 16px; height: 16px; padding: 7px; border-radius: 10px;
+  color: var(--site-cobalt) !important; background: var(--glow-grad-light); box-shadow: 0 .45em .9em -.45em #B9C7E6, inset 0 0 0 1px rgba(31,75,193,.08);
+  stroke-width: 1.6; vertical-align: middle;
+  transition: color .2s ease, background .2s ease, box-shadow .2s ease;
+}
+.navbar .dropdown-menu .dropdown-item:hover .nav-ico, .navbar .dropdown-menu .dropdown-item:focus-visible .nav-ico {
+  color: #fff !important; background: var(--glow-grad); box-shadow: 0 .45em .9em -.45em #4F78E0;
+}
+.navbar .dropdown-menu .dropdown-item.active .nav-ico, .navbar .dropdown-menu .dropdown-item:active .nav-ico {
+  color: #fff !important; background: rgba(255,255,255,.18); box-shadow: inset 0 0 0 1px rgba(255,255,255,.25);
+}

@@ -4,8 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "site:build": "node scripts/build-localized-site.mjs",
+    "site:check": "node scripts/check-localized-site.mjs",
+    "predev": "npm run site:build",
     "dev": "next dev --webpack",
-    "build": "next build --webpack",
+    "build": "npm run site:build && npm run site:check && next build --webpack",
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit"
   },

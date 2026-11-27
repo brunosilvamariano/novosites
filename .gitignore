@@ -6,3 +6,10 @@ dist
 .vercel/
 next-env.d.ts
 *.tsbuildinfo
+
+# Local source materials and previews
+tmp/
+output/
+.env
+.env.*
+!.env.example

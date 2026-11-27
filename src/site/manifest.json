@@ -1,0 +1,58 @@
+{
+  "pages": {
+    "404": "pages/404.html",
+    "about": "pages/about.html",
+    "contact": "pages/contact.html",
+    "donation-detail": "pages/donation-detail.html",
+    "donation": "pages/donation.html",
+    "event-detail": "pages/event-detail.html",
+    "event": "pages/event.html",
+    "feature": "pages/feature.html",
+    "index": "pages/index.html",
+    "service-detail": "pages/service-detail.html",
+    "service": "pages/service.html",
+    "team": "pages/team.html",
+    "testimonial": "pages/testimonial.html"
+  },
+  "routes": {
+    "404": [
+      "404"
+    ],
+    "index": [
+      ""
+    ],
+    "about": [
+      "sobre-nos"
+    ],
+    "service": [
+      "servicos"
+    ],
+    "service-detail": [
+      "servicos/limpeza-de-estofados"
+    ],
+    "donation": [
+      "tratamentos"
+    ],
+    "donation-detail": [
+      "tratamentos/protecao-de-tecidos"
+    ],
+    "event": [
+      "intervencoes"
+    ],
+    "event-detail": [
+      "intervencoes/preparacao"
+    ],
+    "feature": [
+      "porque-nos"
+    ],
+    "team": [
+      "como-trabalhamos"
+    ],
+    "testimonial": [
+      "cuidados"
+    ],
+    "contact": [
+      "contato"
+    ]
+  }
+}

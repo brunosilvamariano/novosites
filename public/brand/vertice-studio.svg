@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Vértice Studio</title>
+  <rect width="64" height="64" rx="16" fill="#051311"/>
+  <path d="M13 17h10l11 23 12-23h5L34 51h-4L13 17Z" fill="#FFB000"/>
+  <path d="m28 17 6 13 6-13H28Z" fill="#FFF8E8"/>
+  <path d="M14 54h36" stroke="#FFF8E8" stroke-opacity=".35"/>
+</svg>

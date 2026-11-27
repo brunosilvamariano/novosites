@@ -1,0 +1,30 @@
+{
+  "name": "Carol Durando",
+  "logo": "/brand/carol-durando/carol-logo-oficial.png",
+  "headerLogo": "/brand/carol-durando/carol-logo-oficial.png",
+  "theme": "psychology",
+  "logoIncludesName": true,
+  "favicon": "/brand/carol-durando/carol-symbol-oficial.png",
+  "developerName": "Vértice Studio",
+  "developerLogo": "/brand/vertice-studio.svg",
+  "developerUrl": null,
+  "phone": "+55 47 9114-6689",
+  "email": "carol.durando@gmail.com",
+  "serviceArea": "Atendimento presencial e online",
+  "social": {
+    "instagram": "https://www.instagram.com/caroldurandopsicologa/",
+    "facebook": "https://www.facebook.com/461874633999477",
+    "whatsapp": "https://wa.me/554791146689",
+    "twitter": null,
+    "tiktok": null,
+    "linkedin": "https://www.linkedin.com/in/caroldurandopsicologa/"
+  },
+  "canonicalOrigin": null,
+  "creditRemovalLicensed": true,
+  "variant": "carol",
+  "contactMessages": {
+    "appointment": "Olá, Carol! Vim pelo seu site e gostaria de agendar uma consulta. Pode me informar a disponibilidade?",
+    "general": "Olá, Carol! Vim pelo seu site e gostaria de saber mais sobre o seu atendimento.",
+    "lecture": "Olá, Carol! Vim pelo seu site e gostaria de consultar os temas e a disponibilidade para uma palestra."
+  }
+}

@@ -1,0 +1,54 @@
+/* Érika Marques: navy, slate blue, porcelain and muted bronze.
+   Scoped to the proposal header and hero; typography remains Bricolage / Geist. */
+body > header, .header-carousel {
+  --site-navy: #2C494C;
+  --site-cobalt: #356574;
+  --site-cobaltDeep: #2C5260;
+  --site-ink: #344E51;
+  --site-muted: #526569;
+  --site-accent: #9D514A;
+  --site-ice: #FFF8F4;
+  --site-bone: #E3EFE8;
+  --site-frost: #C5DED3;
+  --glow-grad: linear-gradient(0deg, #305B69, #426F7D);
+  --glow-grad-light: linear-gradient(0deg, #F7E6DE, #FFF9F4);
+  --glow-shadow: 0 6px 16px -7px #2055633D;
+  --glow-shadow-hover: 0 8px 18px -7px #20556350;
+  --glow-shadow-light: 0 3px 10px -6px #20556320;
+  --glow-shadow-light-hover: 0 4px 12px -5px #20556330;
+}
+body > header .top-bar.bg-secondary { background: #FFF5EE !important; }
+body > header > .bg-secondary { background: #D7897F !important; }
+body > header .navbar.bg-primary {
+  background: #96C7B3 !important; border-color: #C5DED3;
+  box-shadow: 0 6px 20px #19495410;
+}
+body > header .navbar .navbar-nav .nav-link { color: #344E51 !important; font-weight: 500; }
+body > header .navbar .navbar-nav .nav-link:is(:hover, :focus-visible, .active) { color: #356574 !important; }
+body > header .navbar .dropdown-menu.bg-light { background: #B9D9CA !important; border: 1px solid #C5DED3; box-shadow: 0 14px 30px #19495420; }
+body > header .navbar .dropdown-item { color: #344E51; }
+body > header .navbar .dropdown-item:is(:hover, :focus) { color: #2C494C; background: #E3EFE8; }
+body > header .navbar .h4,
+body > header .navbar.navbar-dark .navbar-toggler,
+body > header .navbar.navbar-dark .navbar-toggler .site-icon { color: #2C494C !important; border-color: #C5DED3; }
+body > header .header-tools .language-switch a[aria-current] { border-color: #D4BE9B; background: #FFFFFF12 !important; }
+body > header .header-tools .language-switch a:hover { background: #FFFFFF20 !important; }
+body > header .mobile-languages .language-switch a[aria-current] { background: #E6EDF2 !important; border-color: #9BAFBD; }
+body > header .top-bar .header-info .header-info-icon { background: #E8EDE5 !important; border-color: #748C7C40 !important; }
+body > header .top-bar .header-info .header-info-icon .site-icon { color: #356574 !important; }
+body > header .top-bar .header-info-label { color: #79665F !important; font-size: 11px; letter-spacing: .05em; }
+body > header .top-bar .header-info-value { color: #344E51 !important; }
+[data-section="carousel"] .header-carousel {
+  background: linear-gradient(120deg, #FFF8F2, #F7E7E1 55%, #E1EEE7) !important;
+}
+#main-content .header-carousel .carousel-text :is(h1,h2) {
+  font-family: var(--site-font-heading); color: #2C494C;
+  font-weight: 650; letter-spacing: -.035em; line-height: 1.1;
+  background: none; -webkit-text-fill-color: currentColor;
+}
+#main-content .header-carousel .carousel-text :is(h1,h2) .text-highlight { color: #845E58; }
+#main-content .header-carousel .carousel-text p { color: #526569; line-height: 1.7; }
+#main-content .header-carousel .carousel-text p .text-highlight { color: #356574; font-weight: 600; }
+.header-carousel .owl-nav button { background: #356574 !important; border-color: #96C7B3 !important; box-shadow: 0 3px 9px #19495422 !important; }
+.header-carousel .hero-portrait::before { background-image: url('/brand/erika-marques/hero-botanicals.svg'); }
+

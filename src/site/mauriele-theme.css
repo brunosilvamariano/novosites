@@ -1,0 +1,136 @@
+/* Mauriele Mendes: sage #98A086, dusty rose #A76D5E, golden tan #C4A071, warm beige #DFCCB1 and terracotta #846044.
+   Scoped to the proposal header and hero; typography remains Bricolage / Geist. */
+body > header, .header-carousel {
+  --site-navy: #44382F;
+  --site-cobalt: #6A4B37;
+  --site-cobaltDeep: #5D402F;
+  --site-ink: #443D33;
+  --site-muted: #655A4D;
+  --site-accent: #875043;
+  --site-ice: #FAF5ED;
+  --site-bone: #E8E8DB;
+  --site-frost: #C5C9B5;
+  --glow-grad: linear-gradient(0deg, #76533C, #846044);
+  --glow-grad-light: linear-gradient(0deg, #EBDCC6, #FCF7EF);
+  --glow-shadow: 0 6px 16px -7px #8460443D;
+  --glow-shadow-hover: 0 8px 18px -7px #84604450;
+  --glow-shadow-light: 0 3px 10px -6px #84604420;
+  --glow-shadow-light-hover: 0 4px 12px -5px #84604430;
+}
+body > header .top-bar.bg-secondary { background: #F6EBDD !important; }
+body > header > .bg-secondary { background: #A76D5E !important; }
+body > header .navbar.bg-primary {
+  background: #98A086 !important; border-color: #C5C9B5;
+  box-shadow: 0 6px 20px #84604412;
+}
+body > header .navbar .navbar-nav .nav-link { color: #443D33 !important; font-weight: 500; }
+body > header .navbar .navbar-nav .nav-link:is(:hover, :focus-visible, .active) { color: #503A2B !important; }
+body > header .navbar .dropdown-menu.bg-light { background: #E3E5D7 !important; border: 1px solid #C5C9B5; box-shadow: 0 14px 30px #84604426; }
+body > header .navbar .dropdown-item { color: #443D33; }
+body > header .navbar .dropdown-item:is(:hover, :focus) { color: #44382F; background: #E8E8DB; }
+body > header .navbar .h4,
+body > header .navbar.navbar-dark .navbar-toggler,
+body > header .navbar.navbar-dark .navbar-toggler .site-icon { color: #44382F !important; border-color: #C5C9B5; }
+body > header .header-tools .language-switch a[aria-current] { border-color: #D4BE9B; background: #FFFFFF12 !important; }
+body > header .header-tools .language-switch a:hover { background: #FFFFFF20 !important; }
+body > header .mobile-languages .language-switch a[aria-current] { background: #E6EDF2 !important; border-color: #9BAFBD; }
+body > header .top-bar .header-info .header-info-icon { background: #E8E8DB !important; border-color: #98A08666 !important; }
+body > header .top-bar .header-info .header-info-icon .site-icon { color: #6A4B37 !important; }
+body > header .top-bar .header-info-label { color: #775C43 !important; font-size: 11px; letter-spacing: .05em; }
+body > header .top-bar .header-info-value { color: #443D33 !important; }
+[data-section="carousel"] .header-carousel {
+  background: radial-gradient(ellipse at 90% 35%, #E2E5D8, #EFE3D0 55%, #FAF5ED 100%) !important;
+}
+#main-content .header-carousel .carousel-text :is(h1,h2) {
+  font-family: var(--site-font-heading); color: #44382F;
+  font-weight: 650; letter-spacing: -.035em; line-height: 1.1;
+  background: none; -webkit-text-fill-color: currentColor;
+}
+#main-content .header-carousel .carousel-text :is(h1,h2) .text-highlight { color: #875043; }
+#main-content .header-carousel .carousel-text p { color: #655A4D; line-height: 1.7; }
+#main-content .header-carousel .carousel-text p .text-highlight { color: #6A4B37; font-weight: 600; }
+.header-carousel .owl-nav button { background: #6A4B37 !important; border-color: #98A086 !important; box-shadow: 0 3px 9px #84604428 !important; }
+.header-carousel .hero-portrait::before { background-image: url('/brand/mauriele-mendes/hero-botanicals.svg'); }
+
+
+body > header, .header-carousel { --psychology-sage: #98A086; --psychology-rose: #A76D5E; --psychology-tan: #C4A071; --psychology-beige: #DFCCB1; --psychology-terracotta: #846044; }
+
+/* Social links share the warm, botanical identity while retaining clear glyphs. */
+body > header .header-social--instagram { --social-brand: #875043; }
+body > header .header-social--whatsapp { --social-brand: #525F45; }
+body > header .header-socials .header-social {
+  border-radius: 10px;
+  background: #F7EEE0;
+  border: 1px solid #84604435;
+  box-shadow: 0 2px 5px #44382F0D;
+}
+body > header .header-socials .header-social:is(:hover, :focus-visible) {
+  background: var(--social-brand); color: #FFF9F1;
+  border-color: var(--social-brand);
+}
+
+/* Editorial portrait triptych: real photographs and live-text credentials. */
+.header-carousel .hero-team-layout { --bs-gutter-x: 3.5rem; }
+.header-carousel .hero-team-layout .carousel-text :is(h1,h2) { font-size: clamp(2.6rem, 4.15vw, 4.5rem); }
+.header-carousel .hero-team {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  align-items: start;
+  gap: 14px;
+  position: relative;
+  isolation: isolate;
+  padding: 28px 0 34px;
+}
+.header-carousel .hero-team::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 12% -20px 10%;
+  background: linear-gradient(145deg,#98A08620,#98A08608);
+  border: 1px solid #98A08630;
+  border-radius: 48% 52% 42% 58% / 55% 35% 65% 45%;
+  transform: rotate(-8deg);
+}
+.header-carousel .hero-team__card { margin: 0; min-width: 0; }
+.header-carousel .hero-team__card--marina { padding-top: 64px; }
+.header-carousel .hero-team__card--vivian { padding-top: 24px; }
+.header-carousel .hero-team__card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1.65;
+  object-fit: cover;
+  object-position: 50% 28%;
+  border-radius: 3px;
+  box-shadow: 0 24px 32px -24px #44382F66;
+  filter: saturate(.84);
+}
+.header-carousel .hero-team__card figcaption { margin-top: 20px; padding-top: 13px; border-top: 1px solid #84604455; color: #44382F; }
+.header-carousel .hero-team__card figcaption span {
+  display: block;
+  font-family: Georgia,serif;
+  font-size: clamp(17px,1.5vw,22px);
+  line-height: 1.25;
+  letter-spacing: -.025em;
+  max-width: 9em;
+  min-height: 1.4em;
+}
+.header-carousel .hero-team__card figcaption small { display: block; font-size: 10px; letter-spacing: .09em; margin-top: 7px; color: #846044; }
+@media(min-width:992px) {
+  .header-carousel .hero-team-layout .carousel-text > .d-flex { flex-wrap: nowrap; gap: 10px; }
+  .header-carousel .hero-team-layout .carousel-text > .d-flex .btn { margin-right: 0 !important; font-size: 13px; padding: 14px 16px !important; white-space: nowrap; }
+}
+@media(max-width:991.98px) {
+  .header-carousel .hero-team { max-width: 680px; margin: 0 auto; }
+  .header-carousel .hero-team-layout .carousel-text :is(h1,h2) { font-size: clamp(2.5rem,6.5vw,4rem); }
+}
+@media(max-width:575.98px) {
+  .header-carousel .hero-team { gap: 10px; padding: 16px 0; }
+  .header-carousel .hero-team__card--marina { padding-top: 34px; }
+  .header-carousel .hero-team__card--vivian { padding-top: 12px; }
+  .header-carousel .hero-team__card img { aspect-ratio: 1 / 2.25; }
+  .header-carousel .hero-team__card figcaption { margin-top: 14px; padding-top: 10px; }
+  .header-carousel .hero-team__card figcaption span { font-size: 15px; min-height: 3.75em; }
+  .header-carousel .hero-team__card figcaption small { font-size: 9px; letter-spacing: .01em; }
+}
+

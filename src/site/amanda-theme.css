@@ -1,0 +1,79 @@
+/* Amanda Narloch — ivory, beige, sand, camel, caramel, chestnut, cognac, coffee and espresso. Header and hero only. */
+body > header, .header-carousel {
+  --site-navy: #2A211B;
+  --site-cobalt: #71492F;
+  --site-cobaltDeep: #503424;
+  --site-ink: #39291F;
+  --site-muted: #6A5849;
+  --site-accent: #915733;
+  --site-ice: #F4EFE7;
+  --site-bone: #E5D8C8;
+  --site-frost: #C9AF95;
+  --glow-grad: linear-gradient(0deg, #503424, #8A5D3B);
+  --glow-grad-light: linear-gradient(0deg, #DDD0BE, #F4EFE7);
+  --glow-shadow: 0 6px 16px -7px #A77A513D;
+  --glow-shadow-hover: 0 8px 18px -7px #A77A5150;
+  --glow-shadow-light: 0 3px 10px -6px #A77A5120;
+  --glow-shadow-light-hover: 0 4px 12px -5px #A77A5130;
+}
+body > header .top-bar.bg-secondary { background: #F4EFE7 !important; }
+body > header > .bg-secondary { background: #A77A51 !important; }
+body > header .navbar.bg-primary {
+  background: #C9AF95 !important; border-color: #C9AF95;
+  box-shadow: 0 6px 20px #A77A5112;
+}
+body > header .navbar .navbar-nav .nav-link { color: #39291F !important; font-weight: 500; }
+body > header .navbar .navbar-nav .nav-link:is(:hover, :focus-visible, .active) { color: #503424 !important; }
+body > header .navbar .dropdown-menu.bg-light { background: #E9DFD2 !important; border: 1px solid #C9AF95; box-shadow: 0 14px 30px #A77A5126; }
+body > header .navbar .dropdown-item { color: #39291F; }
+body > header .navbar .dropdown-item:is(:hover, :focus) { color: #2A211B; background: #E5D8C8; }
+body > header .navbar .h4,
+body > header .navbar.navbar-dark .navbar-toggler,
+body > header .navbar.navbar-dark .navbar-toggler .site-icon { color: #2A211B !important; border-color: #C9AF95; }
+body > header .header-tools .language-switch a[aria-current] { border-color: #D4BE9B; background: #FFFFFF12 !important; }
+body > header .header-tools .language-switch a:hover { background: #FFFFFF20 !important; }
+body > header .mobile-languages .language-switch a[aria-current] { background: #E9DFD2 !important; border-color: #B89673; }
+body > header .top-bar .header-info .header-info-icon { background: #E5D8C8 !important; border-color: #C9AF9566 !important; }
+body > header .top-bar .header-info .header-info-icon .site-icon { color: #71492F !important; }
+body > header .top-bar .header-info-label { color: #71492F !important; font-size: 11px; letter-spacing: .05em; }
+body > header .top-bar .header-info-value { color: #39291F !important; }
+[data-section="carousel"] .header-carousel {
+  background: radial-gradient(ellipse at 90% 35%, #DDD0BE, #E9DFD2 55%, #F4EFE7 100%) !important;
+}
+#main-content .header-carousel .carousel-text :is(h1,h2) {
+  font-family: var(--site-font-heading); color: #2A211B;
+  font-weight: 650; letter-spacing: -.035em; line-height: 1.1;
+  background: none; -webkit-text-fill-color: currentColor;
+}
+#main-content .header-carousel .carousel-text :is(h1,h2) .text-highlight { color: #915733; }
+#main-content .header-carousel .carousel-text p { color: #6A5849; line-height: 1.7; }
+#main-content .header-carousel .carousel-text p .text-highlight { color: #71492F; font-weight: 600; }
+.header-carousel .owl-nav button { background: #71492F !important; border-color: #C9AF95 !important; box-shadow: 0 3px 9px #A77A5128 !important; }
+.header-carousel .hero-portrait::before { background-image: url('/brand/amanda-narloch/hero-botanicals.svg'); }
+
+
+body > header, .header-carousel { --psychology-sage: #C9AF95; --psychology-rose: #A77A51; --psychology-tan: #B89673; --psychology-beige: #DDD0BE; --psychology-terracotta: #A77A51; }
+
+/* Social links share the warm, botanical identity while retaining clear glyphs. */
+body > header .header-social--instagram { --social-brand: #915733; }
+body > header .header-social--whatsapp { --social-brand: #503424; }
+body > header .header-socials .header-social {
+  border-radius: 10px;
+  background: #F4EFE7;
+  border: 1px solid #A77A5135;
+  box-shadow: 0 2px 5px #2A211B0D;
+}
+body > header .header-socials .header-social:is(:hover, :focus-visible) {
+  background: var(--social-brand); color: #F4EFE7;
+  border-color: var(--social-brand);
+}
+
+
+.header-carousel .hero-portrait .carousel-img { background: #DDD0BE; }
+.header-carousel .hero-portrait .carousel-img > img { display:block; aspect-ratio: 1; object-fit:cover; object-position:50% 35%; }
+.header-carousel .hero-portrait .carousel-img > img[src*="retrato-marrom"] { object-fit:contain; object-position:center bottom; padding-top:32px; }
+
+/* Deep coffee text provides contrast against the light sand navigation. */
+body > header .header-social--facebook { --social-brand: #71492F; }
+.header-carousel .btn-primary { color: #F4EFE7 !important; }
+
