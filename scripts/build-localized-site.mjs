@@ -207,6 +207,10 @@ for (const loc of locales) {
     const filename = relative ? relative + '.html' : 'index.html'
     const destination = path.join(output,filename)
     await fs.mkdir(path.dirname(destination),{recursive:true})
+    if (id === 'index') {
+      html = html.replace('data-section="carousel"', 'id="inicio" data-section="carousel"');
+      html = html.replaceAll('href="/sobre-nos"', 'href="#sobre-carol"').replaceAll('href="/servicos"', 'href="#atuacao"').replaceAll('href="/contato"', 'href="#contato"').replaceAll('href="/"', 'href="#inicio"');
+    }
     await fs.writeFile(destination,html)
   }
 }

@@ -290,3 +290,11 @@ body > header .nav-bar { --nav-inset: 90px; padding-inline: calc(var(--nav-inset
 @media(min-width:1200px) and (max-width:1399.98px) { body > header .nav-bar { --nav-inset: 32px; } }
 @media(max-width:1199.98px) { body > header .nav-bar { --nav-inset: 16px; } }
 
+
+/* Presentation anchors and official WhatsApp action. */
+#inicio,#atuacao,#contato { scroll-margin-top: 90px; }
+.carol-whatsapp-float { position: fixed; right: 24px; bottom: 24px; z-index: 1040; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #25D366; color: #FFFFFF; box-shadow: 0 6px 22px #075E5433; transition: background-color 300ms ease,box-shadow 300ms ease; }
+.carol-whatsapp-float .site-icon { width: 29px; height: 29px; }
+.carol-whatsapp-float:is(:hover,:focus-visible) { background: #128C7E; color: #FFFFFF; box-shadow: 0 8px 26px #075E5444; }
+.carol-whatsapp-float:focus-visible { outline: 2px solid #075E54; outline-offset: 4px; }
+@media(max-width:575.98px) { .carol-whatsapp-float { right: 18px; bottom: 18px; } }

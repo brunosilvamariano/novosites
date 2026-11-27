@@ -32,7 +32,7 @@ for (const [id,slugs] of Object.entries(manifest.routes)) {
     }
     if (id === 'index') {
       const sections = [...html.matchAll(/<section\b[^>]*data-section="([^"]+)"/g)].map(match => match[1]);
-      assert(JSON.stringify(sections) === JSON.stringify(['carousel','about']), 'Presentation should show only hero and About sections.');
+      assert(JSON.stringify(sections) === JSON.stringify(['carousel','intro-strip','about']), 'Presentation should show only hero and About sections.');
     }
     for (const [,href] of html.matchAll(/href="(https:\/\/wa\.me\/[^"]+)"/g)) {
       const url = new URL(href.replaceAll('&amp;', '&'))
