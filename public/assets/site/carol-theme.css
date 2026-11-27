@@ -298,3 +298,60 @@ body > header .nav-bar { --nav-inset: 90px; padding-inline: calc(var(--nav-inset
 .carol-whatsapp-float:is(:hover,:focus-visible) { background: #128C7E; color: #FFFFFF; box-shadow: 0 8px 26px #075E5444; }
 .carol-whatsapp-float:focus-visible { outline: 2px solid #075E54; outline-offset: 4px; }
 @media(max-width:575.98px) { .carol-whatsapp-float { right: 18px; bottom: 18px; } }
+
+/* Requested mobile changes only: logo instead of Menu, animated SVG toggle. */
+@media(max-width:991.98px) {
+  .carol-mobile-brand { display: inline-flex; align-items: center; min-width: 0; }
+  .carol-mobile-brand img { display: block; width: clamp(160px,50vw,225px); max-width: 100%; height: auto; }
+  body > header .navbar .navbar-toggler { display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 1px solid #19939330 !important; border-radius: 14px; background: #E1F0F080; color: #116A6A !important; box-shadow: none; transition: background 300ms ease,border-color 300ms ease; }
+  body > header .navbar .navbar-toggler:hover { background: #E1F0F0; border-color: #19939370 !important; }
+  body > header .navbar .navbar-toggler:focus-visible { outline: 2px solid #116A6A; outline-offset: 4px; }
+  .carol-menu-icon { width: 25px; height: 25px; }
+  .carol-menu-icon path { transform-origin: 12px 12px; transition: transform 420ms cubic-bezier(.22,.61,.36,1); }
+  .navbar-toggler[aria-expanded="true"] .carol-menu-icon__top { transform: translateY(4px) rotate(45deg); transform-origin: 12px 8px; }
+  .navbar-toggler[aria-expanded="true"] .carol-menu-icon__bottom { transform: translateY(-4px) rotate(-45deg); transform-origin: 12px 16px; }
+}
+
+/* The compact symbol descends into the mobile bar as the top brand scrolls away. */
+@media(max-width:991.98px) {
+  .carol-mobile-brand { width: 44px; height: 46px; justify-content: center; opacity: var(--nav-expand,0); visibility: hidden; transform: translateY(calc(-34px * (1 - var(--nav-expand,0)))); will-change: transform,opacity; }
+  .nav-bar.has-compact-brand .carol-mobile-brand { visibility: visible; }
+  .carol-mobile-brand img { width: 30px; max-height: 42px; height: auto; }
+}
+@media(prefers-reduced-motion:reduce) { .carol-mobile-brand { transform: none; will-change: auto; } }
+
+/* Shelto reference: 48px / 24px square-ended strokes in a 64 x 44 target. */
+@media(max-width:991.98px) {
+  body > header .navbar .navbar-toggler { width: 64px; height: 44px; padding: 0; border: 0 !important; border-radius: 0; background: transparent; transition: background-color 300ms ease; }
+  body > header .navbar .navbar-toggler:hover { background: #19939312; }
+  .carol-menu-icon { width: 64px; height: 44px; }
+  .carol-menu-icon path { transition: transform 400ms cubic-bezier(.25,.46,.45,.94); }
+  .carol-menu-icon__top { transform-origin: 32px 17px; }
+  .carol-menu-icon__bottom { transform-origin: 8px 26px; }
+  .navbar-toggler[aria-expanded="true"] .carol-menu-icon__top { transform: translateY(5px); transform-origin: 32px 17px; }
+  .navbar-toggler[aria-expanded="true"] .carol-menu-icon__bottom { transform: scaleX(0); transform-origin: 8px 26px; }
+}
+
+/* Mobile panel floats below the bar without moving the page content. */
+@media(max-width:991.98px) {
+  body > header .navbar { position: relative; }
+  body > header #navbarCollapse { position: absolute; left: 0; right: 0; top: 100%; z-index: 2; background: #F7FAFA; border: 1px solid #19939324; border-top: 0; border-radius: 0 0 22px 22px; box-shadow: 0 22px 42px -20px #116A6A45; }
+  body > header #navbarCollapse.collapsing { transition: height 420ms cubic-bezier(.22,.61,.36,1); }
+  body > header #navbarCollapse.show { max-height: var(--menu-available,calc(100dvh - 80px)); overflow-y: auto; overscroll-behavior: contain; }
+  body > header #navbarCollapse .navbar-nav { padding: 16px 22px 8px; }
+  body > header #navbarCollapse .nav-link { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; margin: 0; padding: 16px 4px; border-bottom: 1px solid #19939320; border-radius: 0; background: transparent; box-shadow: none; }
+  body > header #navbarCollapse .nav-link:is(:hover,:focus-visible) { color: #116A6A !important; background: #E1F0F050; }
+  body > header #navbarCollapse .nav-link:not(.dropdown-toggle)::after { content: '↗'; color: #199393; font-size: inherit; font-weight: 400; }
+  body > header #navbarCollapse .dropdown-menu.bg-light { position: static !important; transform: none !important; min-width: 0; margin: 6px 0 10px !important; padding: 6px 8px; border: 0; border-left: 1px solid #19939360; border-radius: 0 10px 10px 0; background: #E1F0F050 !important; box-shadow: none; }
+  body > header #navbarCollapse .dropdown-item { display: block; padding: 12px; white-space: normal; border-radius: 6px; }
+  body > header #navbarCollapse .dropdown-toggle[aria-expanded="true"]::after { transform: rotate(180deg); }
+  body > header #navbarCollapse .navbar-end { padding: 16px 26px 24px; }
+  body > header #navbarCollapse .navbar-end > .d-none { display: block !important; }
+  body > header #navbarCollapse .header-socials { justify-content: flex-start; }
+  .carol-menu-backdrop { position: fixed; inset: 0; z-index: 1020; background: #193C3C20; opacity: 0; visibility: hidden; transition: opacity 350ms ease,visibility 350ms ease; }
+  body.carol-menu-open .carol-menu-backdrop { visibility: visible; opacity: 1; }
+}
+@media(min-width:992px) { .carol-menu-backdrop { display: none; } }
+
+/* Anchor alignment follows the actual fixed bar height at every breakpoint. */
+#inicio,#sobre-carol,#atuacao,#contato { scroll-margin-top: var(--section-anchor-offset,65px); }

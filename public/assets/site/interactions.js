@@ -1,5 +1,5 @@
 /* Progressive enhancement only: language navigation works without JavaScript. */
-(() => {
+;(() => {
   'use strict'
   const source = document.getElementById('site-messages')
   if (!source) return
@@ -99,3 +99,45 @@
   })
 })()
 
+
+
+// Mobile panel behavior; keep Bootstrap 5.0 as the single collapse controller.
+;(() => {
+  const nav = document.querySelector('body > header .navbar');
+  const panel = nav?.querySelector('#navbarCollapse');
+  const toggle = nav?.querySelector('.navbar-toggler');
+  if (!panel || !toggle || !window.bootstrap?.Collapse) return;
+  const media = matchMedia('(max-width:991.98px)');
+  const controller = bootstrap.Collapse.getInstance(panel) || new bootstrap.Collapse(panel,{toggle:false});
+  const backdrop = document.createElement('div');
+  backdrop.className = 'carol-menu-backdrop';
+  backdrop.setAttribute('aria-hidden','true');
+  document.body.append(backdrop);
+  let queuedClose = false, anchor = null;
+  const close = () => {
+    if (panel.classList.contains('collapsing')) queuedClose = true;
+    else controller.hide();
+  };
+  const measure = () => panel.style.setProperty('--menu-available', Math.max(160, innerHeight - nav.getBoundingClientRect().bottom - 14) + 'px');
+  toggle.setAttribute('aria-label','Abrir menu');
+  panel.addEventListener('show.bs.collapse', () => { measure(); document.body.classList.add('carol-menu-open'); toggle.setAttribute('aria-label','Fechar menu'); });
+  panel.addEventListener('shown.bs.collapse', () => { if (queuedClose) { queuedClose = false; controller.hide(); } });
+  panel.addEventListener('hide.bs.collapse', () => document.body.classList.remove('carol-menu-open'));
+  panel.addEventListener('hidden.bs.collapse', () => {
+    toggle.setAttribute('aria-label','Abrir menu');
+    panel.querySelectorAll('.dropdown-menu.show').forEach(menu => (bootstrap.Dropdown.getInstance(menu.previousElementSibling) || new bootstrap.Dropdown(menu.previousElementSibling)).hide());
+    if (anchor) { document.getElementById(anchor)?.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth'}); anchor = null; }
+  });
+  document.addEventListener('click', event => {
+    if (!media.matches) return;
+    if (!nav.contains(event.target)) { close(); return; }
+    const link = event.target.closest('a:not(.dropdown-toggle)');
+    if (link) { const href = link.getAttribute('href'); anchor = href?.startsWith('#') ? href.slice(1) : null; close(); }
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && media.matches && (panel.classList.contains('show') || panel.classList.contains('collapsing'))) { close(); toggle.focus(); }
+  },true);
+  addEventListener('resize', measure);
+  addEventListener('scroll', () => { if (document.body.classList.contains('carol-menu-open')) measure(); }, {passive:true});
+  media.addEventListener('change', () => { if (!media.matches) { close(); document.body.classList.remove('carol-menu-open'); } });
+})();

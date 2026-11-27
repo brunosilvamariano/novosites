@@ -27,10 +27,17 @@
             const progress = Math.min(1, Math.max(0, (window.scrollY - Math.max(0, topbarHeight - 60)) / 120));
             const eased = progress * progress * (3 - 2 * progress);
             siteNav.style.setProperty('--nav-expand', eased.toFixed(4));
+            siteNav.classList.toggle('has-compact-brand', progress > 0);
+            const compactBrand = siteNav.querySelector('.carol-mobile-brand');
+            if (compactBrand) {
+                compactBrand.inert = progress === 0 && window.innerWidth < 992;
+                compactBrand.setAttribute('aria-hidden', String(progress === 0 && window.innerWidth < 992));
+            }
         };
         const measureSticky = () => {
             topbarHeight = Math.max(0, siteHeader.offsetHeight - siteNav.parentElement.offsetHeight);
             siteHeader.style.setProperty('--header-topbar-offset', topbarHeight + 'px');
+            document.documentElement.style.setProperty('--section-anchor-offset', siteNav.offsetHeight + 'px');
             paintSticky();
         };
         window.addEventListener('scroll', () => {
@@ -88,7 +95,7 @@
 
 
     // Header carousel
-    $(".header-carousel").owlCarousel({
+    $(".header-carousel.owl-carousel").owlCarousel({
         // Elegant cross-fade; the staggered text and image reveal lives in site.css.
         animateOut: 'heroFadeOut',
         animateIn: 'heroFadeIn',
